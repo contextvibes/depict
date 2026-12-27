@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 580" width="1050" height="580" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Why one personal attack leads to the next</title><desc id="d">A feedback loop: attack, feeling attacked, attacking back, an open claim, frustration, and another attack. Taking a pause and restating the claim hold it back.</desc><rect width="1050" height="580" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">Why one personal attack leads to the next</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">A likely pattern, reasoned out, not measured.</text>
+<polyline points="40,104 67,104" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M76,104 L65,110 L65,98 z" fill="#2563eb"/>
+<text x="86" y="109" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">causes more of</text>
+<path d="M210,104 h33" stroke="#64748b" stroke-width="2.5"/><path d="M244,95 v18" stroke="#64748b" stroke-width="4"/>
+<text x="256" y="109" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">holds back</text>
+<polyline points="290,180 391,180" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M400,180 L389,186 L389,174 z" fill="#2563eb"/>
+<polyline points="650,180 751,180" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M760,180 L749,186 L749,174 z" fill="#2563eb"/>
+<polyline points="885,210 885,321" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M885,330 L891,319 L879,319 z" fill="#2563eb"/>
+<polyline points="760,360 659,360" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M650,360 L661,354 L661,366 z" fill="#2563eb"/>
+<polyline points="400,360 165,360 165,219" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M165,210 L159,221 L171,221 z" fill="#2563eb"/>
+<rect x="40" y="150" width="250" height="60" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="54" y="176" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">A personal attack</text>
+<text x="54" y="195" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">ad hominem</text>
+<rect x="400" y="150" width="250" height="60" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="414" y="176" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">The other feels attacked</text>
+<text x="414" y="195" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">the claim drops out of sight</text>
+<rect x="760" y="150" width="250" height="60" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="774" y="176" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">The reply attacks back</text>
+<text x="774" y="195" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">tu quoque, straw man</text>
+<rect x="760" y="330" width="250" height="60" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="774" y="356" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">The claim stays open</text>
+<text x="774" y="375" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">nobody argued about it</text>
+<rect x="400" y="330" width="250" height="60" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="414" y="356" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">Frustration grows</text>
+<text x="414" y="375" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">on both sides</text>
+<text x="525" y="264" font-size="15" font-weight="700" fill="#1a2230" text-anchor="middle">Each round feeds the next one</text>
+<text x="525" y="284" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="middle">the loop does not stop by itself</text>
+<rect x="400" y="480" width="250" height="60" rx="10" fill="#f6f8fb" stroke="#64748b"/>
+<text x="414" y="506" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">Take a pause</text>
+<text x="414" y="525" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">lets it cool down</text>
+<rect x="760" y="480" width="250" height="60" rx="10" fill="#f6f8fb" stroke="#64748b"/>
+<text x="774" y="506" font-size="15" font-weight="700" fill="#1a2230" text-anchor="start">Restate the claim</text>
+<text x="774" y="525" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">gives them something to argue</text>
+<path d="M525,480 V394" stroke="#64748b" stroke-width="2.5"/><path d="M513,394 h24" stroke="#64748b" stroke-width="4"/>
+<path d="M885,480 V394" stroke="#64748b" stroke-width="2.5"/><path d="M873,394 h24" stroke="#64748b" stroke-width="4"/></svg>

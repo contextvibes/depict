@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 690" width="1500" height="690" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">What a discussion is made of, and where each fallacy sits</title><desc id="d">A discussion holds a speaker, an argument, a listener and a reply. The argument holds reasons, a step, a claim and words; the reasons hold evidence and assumptions. Each of 37 fallacies sits in one part.</desc><rect width="1500" height="690" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">What a discussion is made of, and where each fallacy sits</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">A box inside a box is a part of it. In red: the fallacies that go wrong in that part. Where each one sits is one way to see it, not a standard.</text>
+<rect x="40" y="100" width="1420" height="560" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="60" y="130" font-size="18" font-weight="700" fill="#1a2230" text-anchor="start">A discussion</text>
+<rect x="60" y="150" width="212" height="380" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="74" y="175" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The speaker</text>
+<text x="74" y="193" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">who says it</text>
+<text x="74" y="220" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad hominem</text>
+<text x="74" y="242" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Tu quoque</text>
+<text x="74" y="264" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad verecundiam</text>
+<text x="74" y="286" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad crumenam</text>
+<text x="74" y="308" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad lazarum</text>
+<text x="74" y="330" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Genetic fallacy</text>
+<rect x="290" y="150" width="920" height="380" rx="12" fill="#eaf1fe" stroke="#2563eb"/>
+<text x="310" y="180" font-size="18" font-weight="700" fill="#1a2230" text-anchor="start">The argument</text>
+<rect x="310" y="196" width="382" height="222" rx="10" fill="#f6f8fb" stroke="#94a3b8"/>
+<text x="326" y="222" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Reasons</text>
+<rect x="324" y="234" width="172" height="172" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="338" y="259" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Evidence</text>
+<text x="338" y="277" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">what was seen</text>
+<text x="338" y="304" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Cherry picking</text>
+<text x="338" y="326" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Texas sharpshooter</text>
+<text x="338" y="348" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Hasty generalisation</text>
+<text x="338" y="370" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Base rate neglect</text>
+<rect x="506" y="234" width="172" height="172" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="520" y="259" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Assumptions</text>
+<text x="520" y="277" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">taken as given</text>
+<text x="520" y="304" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Begging the question</text>
+<text x="520" y="326" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">False dilemma</text>
+<text x="520" y="348" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Loaded question</text>
+<text x="520" y="370" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Slippery slope</text>
+<text x="520" y="392" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Special pleading</text>
+<rect x="706" y="196" width="334" height="222" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="720" y="221" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The step</text>
+<text x="720" y="239" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">from the reasons to the claim</text>
+<text x="720" y="266" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Post hoc</text>
+<text x="720" y="288" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Cum hoc</text>
+<text x="720" y="310" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Gambler’s fallacy</text>
+<text x="720" y="332" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Composition</text>
+<text x="720" y="354" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Division</text>
+<text x="862" y="266" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad ignorantiam</text>
+<text x="862" y="288" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Affirming the consequent</text>
+<text x="862" y="310" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Denying the antecedent</text>
+<text x="862" y="332" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Undistributed middle</text>
+<text x="862" y="354" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Fallacy fallacy</text>
+<rect x="1054" y="196" width="140" height="222" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="1068" y="221" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The claim</text>
+<text x="1068" y="239" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">what to believe</text>
+<text x="1068" y="266" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">no fallacy sits</text>
+<text x="1068" y="286" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">here</text>
+<rect x="310" y="440" width="884" height="72" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="324" y="465" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The words</text>
+<text x="415" y="465" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">used in every part</text>
+<text x="324" y="493" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Equivocation</text>
+<text x="514" y="493" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">No true Scotsman</text>
+<rect x="1228" y="150" width="212" height="380" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="1242" y="175" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The listener</text>
+<text x="1242" y="193" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">pushed by something else</text>
+<text x="1242" y="220" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad baculum</text>
+<text x="1242" y="242" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad misericordiam</text>
+<text x="1242" y="264" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad populum</text>
+<text x="1242" y="286" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad nauseam</text>
+<text x="1242" y="308" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad antiquitatem</text>
+<text x="1242" y="330" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad novitatem</text>
+<text x="1242" y="352" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Ad consequentiam</text>
+<rect x="60" y="564" width="1380" height="72" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="74" y="589" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">The reply</text>
+<text x="165" y="589" font-size="12.5" font-weight="400" fill="#5a6478" text-anchor="start">what comes back</text>
+<text x="74" y="617" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Straw man</text>
+<text x="264" y="617" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Red herring</text>
+<text x="454" y="617" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">Moving the goalposts</text></svg>

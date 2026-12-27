@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1464 1184" width="1464" height="1184" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Which fallacy is it? A decision tree</title><desc id="d">Seven yes or no questions, asked in order. Each yes leads to a set of narrower questions that name one of 37 fallacies, with a note on when it is not a fallacy.</desc><rect width="1464" height="1184" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230">Which fallacy is it? A decision tree</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478">Start at 1. On a yes, go right and take the first box that fits, reading left to right. Then carry on down: one argument can hold several. The order is one way to see it.</text>
+<rect x="40" y="117.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="155.0" font-size="20" font-weight="700" fill="#2563eb">1</text>
+<text x="78" y="145.0" font-size="14.5" font-weight="700" fill="#1a2230">Does it dodge the</text>
+<text x="78" y="164.0" font-size="14.5" font-weight="700" fill="#1a2230">actual claim?</text>
+<path d="M276,149.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,149.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="141.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="100" width="1078" height="98" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="122" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when the side point really bears on the claim.</text>
+<rect x="362" y="134" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="153" font-size="12.5" font-weight="400" fill="#5a6478">Answers a distorted version of it?</text>
+<text x="374" y="172" font-size="14.5" font-weight="700" fill="#1a2230">Straw man</text>
+<rect x="626" y="134" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="153" font-size="12.5" font-weight="400" fill="#5a6478">Asks for more once the bar is met?</text>
+<text x="638" y="172" font-size="14.5" font-weight="700" fill="#1a2230">Moving the goalposts</text>
+<rect x="890" y="134" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="153" font-size="12.5" font-weight="400" fill="#5a6478">Changes the subject?</text>
+<text x="902" y="172" font-size="14.5" font-weight="700" fill="#1a2230">Red herring</text>
+<path d="M158.0,181.0 V246.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,255.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="207" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="255.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="293.0" font-size="20" font-weight="700" fill="#2563eb">2</text>
+<text x="78" y="283.0" font-size="14.5" font-weight="700" fill="#1a2230">Does it judge who says it</text>
+<text x="78" y="302.0" font-size="14.5" font-weight="700" fill="#1a2230">or where it comes from?</text>
+<path d="M276,287.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,287.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="279.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="210" width="1078" height="154" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="232" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when the source matters: an honest witness, a real expert on this subject.</text>
+<rect x="362" y="244" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="263" font-size="12.5" font-weight="400" fill="#5a6478">“You do it too”?</text>
+<text x="374" y="282" font-size="14.5" font-weight="700" fill="#1a2230">Tu quoque</text>
+<rect x="626" y="244" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="263" font-size="12.5" font-weight="400" fill="#5a6478">Attacks the person?</text>
+<text x="638" y="282" font-size="14.5" font-weight="700" fill="#1a2230">Ad hominem</text>
+<rect x="890" y="244" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="263" font-size="12.5" font-weight="400" fill="#5a6478">Leans on an irrelevant authority?</text>
+<text x="902" y="282" font-size="14.5" font-weight="700" fill="#1a2230">Ad verecundiam</text>
+<rect x="1154" y="244" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="263" font-size="12.5" font-weight="400" fill="#5a6478">Right because rich?</text>
+<text x="1166" y="282" font-size="14.5" font-weight="700" fill="#1a2230">Ad crumenam</text>
+<rect x="362" y="300" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="319" font-size="12.5" font-weight="400" fill="#5a6478">Right because poor?</text>
+<text x="374" y="338" font-size="14.5" font-weight="700" fill="#1a2230">Ad lazarum</text>
+<rect x="626" y="300" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="319" font-size="12.5" font-weight="400" fill="#5a6478">Any other origin?</text>
+<text x="638" y="338" font-size="14.5" font-weight="700" fill="#1a2230">Genetic fallacy</text>
+<path d="M158.0,319.0 V412.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,421.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="373" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="421.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="459.0" font-size="20" font-weight="700" fill="#2563eb">3</text>
+<text x="78" y="449.0" font-size="14.5" font-weight="700" fill="#1a2230">Does it push with feeling,</text>
+<text x="78" y="468.0" font-size="14.5" font-weight="700" fill="#1a2230">numbers, age or outcome?</text>
+<path d="M276,453.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,453.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="445.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="376" width="1078" height="154" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="398" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when the question is what to do, so feelings and outcomes count.</text>
+<rect x="362" y="410" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="429" font-size="12.5" font-weight="400" fill="#5a6478">Threatens?</text>
+<text x="374" y="448" font-size="14.5" font-weight="700" fill="#1a2230">Ad baculum</text>
+<rect x="626" y="410" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="429" font-size="12.5" font-weight="400" fill="#5a6478">Asks for pity?</text>
+<text x="638" y="448" font-size="14.5" font-weight="700" fill="#1a2230">Ad misericordiam</text>
+<rect x="890" y="410" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="429" font-size="12.5" font-weight="400" fill="#5a6478">Many people believe it?</text>
+<text x="902" y="448" font-size="14.5" font-weight="700" fill="#1a2230">Ad populum</text>
+<rect x="1154" y="410" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="429" font-size="12.5" font-weight="400" fill="#5a6478">Only repeats it?</text>
+<text x="1166" y="448" font-size="14.5" font-weight="700" fill="#1a2230">Ad nauseam</text>
+<rect x="362" y="466" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="485" font-size="12.5" font-weight="400" fill="#5a6478">It’s old, so it’s right?</text>
+<text x="374" y="504" font-size="14.5" font-weight="700" fill="#1a2230">Ad antiquitatem</text>
+<rect x="626" y="466" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="485" font-size="12.5" font-weight="400" fill="#5a6478">It’s new, so it’s better?</text>
+<text x="638" y="504" font-size="14.5" font-weight="700" fill="#1a2230">Ad novitatem</text>
+<rect x="890" y="466" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="485" font-size="12.5" font-weight="400" fill="#5a6478">The outcome would be nice, or awful?</text>
+<text x="902" y="504" font-size="14.5" font-weight="700" fill="#1a2230">Ad consequentiam</text>
+<path d="M158.0,485.0 V578.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,587.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="539" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="587.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="625.0" font-size="20" font-weight="700" fill="#2563eb">4</text>
+<text x="78" y="615.0" font-size="14.5" font-weight="700" fill="#1a2230">Does it take something</text>
+<text x="78" y="634.0" font-size="14.5" font-weight="700" fill="#1a2230">unproven for granted?</text>
+<path d="M276,619.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,619.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="611.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="542" width="1078" height="154" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="564" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when both sides accept the assumption, or it is backed up elsewhere.</text>
+<rect x="362" y="576" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="595" font-size="12.5" font-weight="400" fill="#5a6478">Hidden inside a question?</text>
+<text x="374" y="614" font-size="14.5" font-weight="700" fill="#1a2230">Loaded question</text>
+<rect x="626" y="576" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="595" font-size="12.5" font-weight="400" fill="#5a6478">The conclusion itself?</text>
+<text x="638" y="614" font-size="14.5" font-weight="700" fill="#1a2230">Begging the question</text>
+<rect x="890" y="576" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="595" font-size="12.5" font-weight="400" fill="#5a6478">That there are only two options?</text>
+<text x="902" y="614" font-size="14.5" font-weight="700" fill="#1a2230">False dilemma</text>
+<rect x="1154" y="576" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="595" font-size="12.5" font-weight="400" fill="#5a6478">That one step leads to disaster?</text>
+<text x="1166" y="614" font-size="14.5" font-weight="700" fill="#1a2230">Slippery slope</text>
+<rect x="362" y="632" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="651" font-size="12.5" font-weight="400" fill="#5a6478">That the rule skips this one case?</text>
+<text x="374" y="670" font-size="14.5" font-weight="700" fill="#1a2230">Special pleading</text>
+<rect x="626" y="632" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="651" font-size="12.5" font-weight="400" fill="#5a6478">That “not disproven” means true?</text>
+<text x="638" y="670" font-size="14.5" font-weight="700" fill="#1a2230">Ad ignorantiam</text>
+<path d="M158.0,651.0 V716.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,725.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="705" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="725.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="763.0" font-size="20" font-weight="700" fill="#2563eb">5</text>
+<text x="78" y="753.0" font-size="14.5" font-weight="700" fill="#1a2230">Does a word or a group</text>
+<text x="78" y="772.0" font-size="14.5" font-weight="700" fill="#1a2230">shift along the way?</text>
+<path d="M276,757.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,757.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="749.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="708" width="1078" height="98" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="730" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when the word keeps one meaning, or the property really carries over.</text>
+<rect x="362" y="742" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="761" font-size="12.5" font-weight="400" fill="#5a6478">Redefines who counts, to dodge a case?</text>
+<text x="374" y="780" font-size="14.5" font-weight="700" fill="#1a2230">No true Scotsman</text>
+<rect x="626" y="742" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="761" font-size="12.5" font-weight="400" fill="#5a6478">Uses one word in two meanings?</text>
+<text x="638" y="780" font-size="14.5" font-weight="700" fill="#1a2230">Equivocation</text>
+<rect x="890" y="742" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="761" font-size="12.5" font-weight="400" fill="#5a6478">From the parts to the whole?</text>
+<text x="902" y="780" font-size="14.5" font-weight="700" fill="#1a2230">Composition</text>
+<rect x="1154" y="742" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="761" font-size="12.5" font-weight="400" fill="#5a6478">From the whole to the parts?</text>
+<text x="1166" y="780" font-size="14.5" font-weight="700" fill="#1a2230">Division</text>
+<path d="M158.0,789.0 V854.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,863.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="815" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="863.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="901.0" font-size="20" font-weight="700" fill="#2563eb">6</text>
+<text x="78" y="891.0" font-size="14.5" font-weight="700" fill="#1a2230">Does it conclude from</text>
+<text x="78" y="910.0" font-size="14.5" font-weight="700" fill="#1a2230">cases, data or chance?</text>
+<path d="M276,895.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,895.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="887.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="818" width="1078" height="154" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="840" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when the sample is large and fair, and other causes are ruled out.</text>
+<rect x="362" y="852" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="871" font-size="12.5" font-weight="400" fill="#5a6478">It came after, so it was caused by it?</text>
+<text x="374" y="890" font-size="14.5" font-weight="700" fill="#1a2230">Post hoc ergo propter hoc</text>
+<rect x="626" y="852" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="871" font-size="12.5" font-weight="400" fill="#5a6478">They go together, so one causes it?</text>
+<text x="638" y="890" font-size="14.5" font-weight="700" fill="#1a2230">Cum hoc ergo propter hoc</text>
+<rect x="890" y="852" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="871" font-size="12.5" font-weight="400" fill="#5a6478">Pattern picked after seeing the data?</text>
+<text x="902" y="890" font-size="14.5" font-weight="700" fill="#1a2230">Texas sharpshooter</text>
+<rect x="1154" y="852" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="871" font-size="12.5" font-weight="400" fill="#5a6478">Leaves out evidence that doesn’t fit?</text>
+<text x="1166" y="890" font-size="14.5" font-weight="700" fill="#1a2230">Cherry picking</text>
+<rect x="362" y="908" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="927" font-size="12.5" font-weight="400" fill="#5a6478">Too few cases?</text>
+<text x="374" y="946" font-size="14.5" font-weight="700" fill="#1a2230">Hasty generalisation</text>
+<rect x="626" y="908" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="927" font-size="12.5" font-weight="400" fill="#5a6478">Expects luck to “even out”?</text>
+<text x="638" y="946" font-size="14.5" font-weight="700" fill="#1a2230">Gambler’s fallacy</text>
+<rect x="890" y="908" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="927" font-size="12.5" font-weight="400" fill="#5a6478">Ignores how common it is overall?</text>
+<text x="902" y="946" font-size="14.5" font-weight="700" fill="#1a2230">Base rate neglect</text>
+<path d="M158.0,927.0 V992.0" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,1001.0 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="981" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="1001.0" width="236" height="64" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="52" y="1039.0" font-size="20" font-weight="700" fill="#2563eb">7</text>
+<text x="78" y="1029.0" font-size="14.5" font-weight="700" fill="#1a2230">Is the logical form</text>
+<text x="78" y="1048.0" font-size="14.5" font-weight="700" fill="#1a2230">itself broken?</text>
+<path d="M276,1033.0 H337" stroke="#2563eb" stroke-width="2.5"/><path d="M346,1033.0 l-11,-6 v12 z" fill="#2563eb"/>
+<text x="294" y="1025.0" font-size="13.5" font-weight="700" fill="#2563eb">yes</text>
+<rect x="346" y="984" width="1078" height="98" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="362" y="1006" font-size="13" font-weight="400" fill="#5a6478">Not a fallacy when “if” really means “only if” (for the first two).</text>
+<rect x="362" y="1018" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="374" y="1037" font-size="12.5" font-weight="400" fill="#5a6478">If A then B; B; so A?</text>
+<text x="374" y="1056" font-size="14.5" font-weight="700" fill="#1a2230">Affirming the consequent</text>
+<rect x="626" y="1018" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="638" y="1037" font-size="12.5" font-weight="400" fill="#5a6478">If A then B; not A; so not B?</text>
+<text x="638" y="1056" font-size="14.5" font-weight="700" fill="#1a2230">Denying the antecedent</text>
+<rect x="890" y="1018" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="902" y="1037" font-size="12.5" font-weight="400" fill="#5a6478">All A are C, all B are C, so A are B?</text>
+<text x="902" y="1056" font-size="14.5" font-weight="700" fill="#1a2230">Undistributed middle</text>
+<rect x="1154" y="1018" width="254" height="48" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1166" y="1037" font-size="12.5" font-weight="400" fill="#5a6478">Bad argument for it, so it’s false?</text>
+<text x="1166" y="1056" font-size="14.5" font-weight="700" fill="#1a2230">Fallacy fallacy</text>
+<path d="M158.0,1065.0 V1093" stroke="#2563eb" stroke-width="2.5" fill="none"/><path d="M158.0,1102 l-6,-11 h12 z" fill="#2563eb"/>
+<text x="168.0" y="1091" font-size="13.5" font-weight="700" fill="#2563eb">no</text>
+<rect x="40" y="1102" width="1384" height="46" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="56" y="1130" font-size="14.5" font-weight="700" fill="#1a2230">None of these 37 found.</text>
+<text x="236" y="1130" font-size="14.5" font-weight="400" fill="#5a6478">The claim can still be wrong: check the facts.</text></svg>

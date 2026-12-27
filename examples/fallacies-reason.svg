@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 724" width="1120" height="724" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Why a fallacy does not prove the claim false</title><desc id="d">Three starting points lead in steps to one conclusion: after a fallacy the claim is still open, so look for a better reason. Each step says why it holds.</desc><rect width="1120" height="724" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">Why a fallacy does not prove the claim false</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">It only takes away one reason. These steps are one way to show it, not a standard proof.</text>
+<rect x="40" y="93" width="34" height="20" rx="5" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="84" y="108" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">taken as given</text>
+<rect x="210" y="93" width="34" height="20" rx="5" fill="#fff" stroke="#94a3b8"/>
+<text x="254" y="108" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">follows from what points to it</text>
+<polyline points="480,103 511,103" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M520,103 L509,109 L509,97 z" fill="#2563eb"/>
+<text x="530" y="108" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">so</text>
+<polyline points="200,222 200,262 310,262 310,295" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M310,304 L316,293 L304,293 z" fill="#2563eb"/>
+<polyline points="560,222 560,262 450,262 450,295" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M450,304 L456,293 L444,293 z" fill="#2563eb"/>
+<polyline points="380,376 380,416 490,416 490,449" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M490,458 L496,447 L484,447 z" fill="#2563eb"/>
+<polyline points="740,376 740,416 630,416 630,449" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M630,458 L636,447 L624,447 z" fill="#2563eb"/>
+<polyline points="560,530 560,603" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M560,612 L566,601 L554,601 z" fill="#2563eb"/>
+<rect x="40" y="150" width="320" height="72" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="200" y="181" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">An argument links reasons to a claim</text>
+<text x="200" y="203" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">the claim itself stands apart</text>
+<rect x="400" y="150" width="320" height="72" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="560" y="181" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">A fallacy is a fault in that link</text>
+<text x="560" y="203" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">in the reasons, or in the step from them</text>
+<rect x="220" y="304" width="320" height="72" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="380" y="335" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">This argument does not show the claim</text>
+<text x="380" y="357" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">another argument still might</text>
+<rect x="580" y="304" width="320" height="72" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="740" y="335" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">A true claim can have a bad reason</text>
+<text x="740" y="357" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">“Earth is round: everybody says so”</text>
+<rect x="400" y="458" width="320" height="72" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="560" y="489" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">The claim is still open</text>
+<text x="560" y="511" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">it may be true, it may be false</text>
+<rect x="400" y="612" width="320" height="72" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="560" y="643" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">Look for a better reason</text>
+<text x="560" y="665" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="middle">before you accept or reject the claim</text>
+<text x="578" y="267" font-size="13.5" font-weight="700" fill="#1a2230" text-anchor="start">because a broken link does not carry the claim</text>
+<text x="758" y="421" font-size="13.5" font-weight="700" fill="#1a2230" text-anchor="start">because losing a reason does not make it false</text>
+<text x="578" y="576" font-size="13.5" font-weight="700" fill="#1a2230" text-anchor="start">because only a better reason can settle it</text></svg>

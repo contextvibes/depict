@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1618 974" width="1618" height="974" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How the fallacies are related</title><desc id="d">37 logical fallacies in eight groups, joined by three kinds of line: is a form of, mirror image, and linked with the reason given. Four have no strong link to the others.</desc><rect width="1618" height="974" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230">How the fallacies are related</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478">Many are special cases, mirror images or neighbours of another one. The groups and links are one way to see it, not a standard.</text>
+<polyline points="40,104 67,104" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M76,104 L65,98 L65,110 z" fill="#2563eb"/>
+<text x="86" y="109" font-size="13.5" font-weight="400" fill="#1a2230">is a form of</text>
+<polyline points="209,104 236,104" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M200,104 L211,98 L211,110 z" fill="#64748b"/>
+<path d="M245,104 L234,98 L234,110 z" fill="#64748b"/>
+<text x="255" y="109" font-size="13.5" font-weight="400" fill="#1a2230">mirror image of each other</text>
+<polyline points="450,104 486,104" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<text x="496" y="109" font-size="13.5" font-weight="400" fill="#1a2230">linked; the text on the line says how</text>
+<rect x="40" y="136" width="1020" height="282" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="56" y="165" font-size="16.5" font-weight="700" fill="#1a2230">Judged by where it comes from, not by what it says</text>
+<rect x="445" y="180" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="457" y="199" font-size="14.5" font-weight="700" fill="#1a2230">Genetic fallacy</text>
+<text x="457" y="216" font-size="12.5" font-weight="400" fill="#5a6478">judges a claim by its origin</text>
+<rect x="56" y="270" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="289" font-size="14.5" font-weight="700" fill="#1a2230">Ad crumenam</text>
+<text x="68" y="306" font-size="12.5" font-weight="400" fill="#5a6478">right because rich</text>
+<rect x="315" y="270" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="327" y="289" font-size="14.5" font-weight="700" fill="#1a2230">Ad lazarum</text>
+<text x="327" y="306" font-size="12.5" font-weight="400" fill="#5a6478">right because poor</text>
+<rect x="574" y="270" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="289" font-size="14.5" font-weight="700" fill="#1a2230">Ad hominem</text>
+<text x="586" y="306" font-size="12.5" font-weight="400" fill="#5a6478">bad person, so wrong</text>
+<rect x="833" y="270" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="845" y="289" font-size="14.5" font-weight="700" fill="#1a2230">Ad verecundiam</text>
+<text x="845" y="306" font-size="12.5" font-weight="400" fill="#5a6478">big name, so right</text>
+<rect x="56" y="356" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="375" font-size="14.5" font-weight="700" fill="#1a2230">Ad antiquitatem</text>
+<text x="68" y="392" font-size="12.5" font-weight="400" fill="#5a6478">old, so right</text>
+<rect x="315" y="356" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="327" y="375" font-size="14.5" font-weight="700" fill="#1a2230">Ad novitatem</text>
+<text x="327" y="392" font-size="12.5" font-weight="400" fill="#5a6478">new, so better</text>
+<rect x="574" y="356" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="375" font-size="14.5" font-weight="700" fill="#1a2230">Tu quoque</text>
+<text x="586" y="392" font-size="12.5" font-weight="400" fill="#5a6478">“you do it too”</text>
+<polyline points="161,270 161,248.0 550,248.0 550,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M550,226 L544,237 L556,237 z" fill="#2563eb"/>
+<polyline points="420,270 420,248.0 550,248.0 550,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M550,226 L544,237 L556,237 z" fill="#2563eb"/>
+<polyline points="679,270 679,248.0 550,248.0 550,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M550,226 L544,237 L556,237 z" fill="#2563eb"/>
+<polyline points="938,270 938,248.0 550,248.0 550,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M550,226 L544,237 L556,237 z" fill="#2563eb"/>
+<polyline points="679,356 679,325" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M679,316 L673,327 L685,327 z" fill="#2563eb"/>
+<polyline points="275,293 306,293" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M266,293 L277,287 L277,299 z" fill="#64748b"/>
+<path d="M315,293 L304,287 L304,299 z" fill="#64748b"/>
+<polyline points="793,293 824,293" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M784,293 L795,287 L795,299 z" fill="#64748b"/>
+<path d="M833,293 L822,287 L822,299 z" fill="#64748b"/>
+<polyline points="275,379 306,379" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M266,379 L277,373 L277,385 z" fill="#64748b"/>
+<path d="M315,379 L304,373 L304,385 z" fill="#64748b"/>
+<rect x="1076" y="136" width="502" height="216" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="1092" y="165" font-size="16.5" font-weight="700" fill="#1a2230">Pulls attention away</text>
+<rect x="1222" y="180" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1234" y="199" font-size="14.5" font-weight="700" fill="#1a2230">Red herring</text>
+<text x="1234" y="216" font-size="12.5" font-weight="400" fill="#5a6478">changes the subject</text>
+<rect x="1092" y="290" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1104" y="309" font-size="14.5" font-weight="700" fill="#1a2230">Straw man</text>
+<text x="1104" y="326" font-size="12.5" font-weight="400" fill="#5a6478">answers a distorted version</text>
+<rect x="1352" y="290" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1364" y="309" font-size="14.5" font-weight="700" fill="#1a2230">Ad misericordiam</text>
+<text x="1364" y="326" font-size="12.5" font-weight="400" fill="#5a6478">pity instead of a reason</text>
+<polyline points="1197,290 1197,258.0 1287,258.0 1287,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M1287,226 L1281,237 L1293,237 z" fill="#2563eb"/>
+<polyline points="1457,290 1457,258.0 1367,258.0 1367,235" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M1367,226 L1361,237 L1373,237 z" fill="#2563eb"/>
+<rect x="1076" y="368" width="502" height="216" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="1092" y="397" font-size="16.5" font-weight="700" fill="#1a2230">Argues from the outcome</text>
+<rect x="1222" y="412" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1234" y="431" font-size="14.5" font-weight="700" fill="#1a2230">Ad consequentiam</text>
+<text x="1234" y="448" font-size="12.5" font-weight="400" fill="#5a6478">nice outcome, so true</text>
+<rect x="1092" y="522" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1104" y="541" font-size="14.5" font-weight="700" fill="#1a2230">Ad baculum</text>
+<text x="1104" y="558" font-size="12.5" font-weight="400" fill="#5a6478">a threat instead of a reason</text>
+<rect x="1352" y="522" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1364" y="541" font-size="14.5" font-weight="700" fill="#1a2230">Slippery slope</text>
+<text x="1364" y="558" font-size="12.5" font-weight="400" fill="#5a6478">unsupported chain of events</text>
+<polyline points="1197,522 1197,490.0 1287,490.0 1287,467" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M1287,458 L1281,469 L1293,469 z" fill="#2563eb"/>
+<polyline points="1457,522 1457,490.0 1367,490.0 1367,467" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M1367,458 L1361,469 L1373,469 z" fill="#b45309"/>
+<text x="1444" y="442" font-size="12.5" font-weight="700" fill="#b45309">the chain ends in</text>
+<text x="1444" y="458" font-size="12.5" font-weight="700" fill="#b45309">a feared outcome</text>
+<rect x="1076" y="600" width="502" height="338" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="1092" y="629" font-size="16.5" font-weight="700" fill="#1a2230">Too little evidence, too big a claim</text>
+<rect x="1092" y="644" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1104" y="663" font-size="14.5" font-weight="700" fill="#1a2230">Texas sharpshooter</text>
+<text x="1104" y="680" font-size="12.5" font-weight="400" fill="#5a6478">pattern found after the fact</text>
+<rect x="1352" y="644" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1364" y="663" font-size="14.5" font-weight="700" fill="#1a2230">Cherry picking</text>
+<text x="1364" y="680" font-size="12.5" font-weight="400" fill="#5a6478">only the evidence that fits</text>
+<polyline points="1302,667 1343,667" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M1352,667 L1341,661 L1341,673 z" fill="#2563eb"/>
+<rect x="1352" y="760" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1364" y="779" font-size="14.5" font-weight="700" fill="#1a2230">Hasty generalisation</text>
+<text x="1364" y="796" font-size="12.5" font-weight="400" fill="#5a6478">too few cases</text>
+<polyline points="1457,690 1457,725.0 1457,725.0 1457,751" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M1457,760 L1451,749 L1463,749 z" fill="#b45309"/>
+<text x="1467" y="729" font-size="12.5" font-weight="700" fill="#b45309">a picked sample</text>
+<rect x="1092" y="876" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1104" y="895" font-size="14.5" font-weight="700" fill="#1a2230">Division</text>
+<text x="1104" y="912" font-size="12.5" font-weight="400" fill="#5a6478">true of whole, so of parts</text>
+<rect x="1352" y="876" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="1364" y="895" font-size="14.5" font-weight="700" fill="#1a2230">Composition</text>
+<text x="1364" y="912" font-size="12.5" font-weight="400" fill="#5a6478">true of parts, so of whole</text>
+<polyline points="1457,806 1457,841.0 1457,841.0 1457,876" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<text x="1467" y="845" font-size="12.5" font-weight="700" fill="#b45309">often confused</text>
+<polyline points="1311,899 1343,899" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M1302,899 L1313,893 L1313,905 z" fill="#64748b"/>
+<path d="M1352,899 L1341,893 L1341,905 z" fill="#64748b"/>
+<rect x="40" y="434" width="502" height="308" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="56" y="463" font-size="16.5" font-weight="700" fill="#1a2230">Logic run the wrong way</text>
+<rect x="56" y="478" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="497" font-size="14.5" font-weight="700" fill="#1a2230">Post hoc</text>
+<text x="68" y="514" font-size="12.5" font-weight="400" fill="#5a6478">after it, so because of it</text>
+<rect x="316" y="478" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="328" y="497" font-size="14.5" font-weight="700" fill="#1a2230">Cum hoc</text>
+<text x="328" y="514" font-size="12.5" font-weight="400" fill="#5a6478">together, so cause</text>
+<rect x="56" y="584" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="603" font-size="14.5" font-weight="700" fill="#1a2230">Affirming the consequent</text>
+<text x="68" y="620" font-size="12.5" font-weight="400" fill="#5a6478">if A then B; B; so A</text>
+<rect x="316" y="584" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="328" y="603" font-size="14.5" font-weight="700" fill="#1a2230">Denying the antecedent</text>
+<text x="328" y="620" font-size="12.5" font-weight="400" fill="#5a6478">if A then B; not A; so not B</text>
+<polyline points="161,524 161,554.0 161,554.0 161,575" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M161,584 L155,573 L167,573 z" fill="#b45309"/>
+<polyline points="421,524 421,554.0 161,554.0 161,575" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M161,584 L155,573 L167,573 z" fill="#b45309"/>
+<text x="173" y="572" font-size="12.5" font-weight="700" fill="#b45309">effect seen, so cause assumed</text>
+<rect x="56" y="680" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="699" font-size="14.5" font-weight="700" fill="#1a2230">Undistributed middle</text>
+<text x="68" y="716" font-size="12.5" font-weight="400" fill="#5a6478">A are C, B are C, so A are B</text>
+<rect x="316" y="680" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="328" y="699" font-size="14.5" font-weight="700" fill="#1a2230">Fallacy fallacy</text>
+<text x="328" y="716" font-size="12.5" font-weight="400" fill="#5a6478">bad argument, so false</text>
+<polyline points="161,680 161,639" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M161,630 L155,641 L167,641 z" fill="#b45309"/>
+<text x="173" y="660" font-size="12.5" font-weight="700" fill="#b45309">same slip, with groups</text>
+<polyline points="421,680 421,639" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M421,630 L415,641 L427,641 z" fill="#2563eb"/>
+<polyline points="275,607 307,607" fill="none" stroke="#64748b" stroke-width="2.5"/>
+<path d="M266,607 L277,601 L277,613 z" fill="#64748b"/>
+<path d="M316,607 L305,601 L305,613 z" fill="#64748b"/>
+<rect x="40" y="758" width="502" height="180" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="56" y="787" font-size="16.5" font-weight="700" fill="#1a2230">No strong link to the others</text>
+<rect x="56" y="806" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="825" font-size="14.5" font-weight="700" fill="#1a2230">Ad populum</text>
+<text x="68" y="842" font-size="12.5" font-weight="400" fill="#5a6478">many believe it, so true</text>
+<rect x="316" y="806" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="328" y="825" font-size="14.5" font-weight="700" fill="#1a2230">Ad nauseam</text>
+<text x="328" y="842" font-size="12.5" font-weight="400" fill="#5a6478">repeated until accepted</text>
+<rect x="56" y="870" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="68" y="889" font-size="14.5" font-weight="700" fill="#1a2230">Gambler’s fallacy</text>
+<text x="68" y="906" font-size="12.5" font-weight="400" fill="#5a6478">expects luck to “even out”</text>
+<rect x="316" y="870" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="328" y="889" font-size="14.5" font-weight="700" fill="#1a2230">Base rate neglect</text>
+<text x="328" y="906" font-size="12.5" font-weight="400" fill="#5a6478">ignores how common it is</text>
+<rect x="558" y="434" width="502" height="292" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="574" y="463" font-size="16.5" font-weight="700" fill="#1a2230">Shields a claim from disproof</text>
+<rect x="704" y="478" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="716" y="497" font-size="14.5" font-weight="700" fill="#1a2230">Special pleading</text>
+<text x="716" y="514" font-size="12.5" font-weight="400" fill="#5a6478">an exemption without a reason</text>
+<rect x="574" y="568" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="587" font-size="14.5" font-weight="700" fill="#1a2230">No true Scotsman</text>
+<text x="586" y="604" font-size="12.5" font-weight="400" fill="#5a6478">redefines who counts</text>
+<rect x="834" y="568" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="846" y="587" font-size="14.5" font-weight="700" fill="#1a2230">Moving the goalposts</text>
+<text x="846" y="604" font-size="12.5" font-weight="400" fill="#5a6478">raises the bar once met</text>
+<polyline points="679,568 679,546.0 769,546.0 769,533" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M769,524 L763,535 L775,535 z" fill="#2563eb"/>
+<polyline points="939,568 939,546.0 849,546.0 849,533" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M849,524 L843,535 L855,535 z" fill="#b45309"/>
+<text x="926" y="504" font-size="12.5" font-weight="700" fill="#b45309">one claim gets</text>
+<text x="926" y="520" font-size="12.5" font-weight="700" fill="#b45309">a stricter bar</text>
+<rect x="574" y="664" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="683" font-size="14.5" font-weight="700" fill="#1a2230">Equivocation</text>
+<text x="586" y="700" font-size="12.5" font-weight="400" fill="#5a6478">a word shifts meaning</text>
+<polyline points="679,614 679,639.0 679,639.0 679,655" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M679,664 L673,653 L685,653 z" fill="#b45309"/>
+<text x="691" y="643" font-size="12.5" font-weight="700" fill="#b45309">works by shifting what the word means</text>
+<rect x="558" y="742" width="502" height="196" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="574" y="771" font-size="16.5" font-weight="700" fill="#1a2230">Assumes what needs proof</text>
+<rect x="574" y="786" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="805" font-size="14.5" font-weight="700" fill="#1a2230">Begging the question</text>
+<text x="586" y="822" font-size="12.5" font-weight="400" fill="#5a6478">assumes the conclusion</text>
+<rect x="834" y="786" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="846" y="805" font-size="14.5" font-weight="700" fill="#1a2230">False dilemma</text>
+<text x="846" y="822" font-size="12.5" font-weight="400" fill="#5a6478">two options when there are more</text>
+<rect x="574" y="876" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="586" y="895" font-size="14.5" font-weight="700" fill="#1a2230">Loaded question</text>
+<text x="586" y="912" font-size="12.5" font-weight="400" fill="#5a6478">assumption built in</text>
+<rect x="834" y="876" width="210" height="46" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="846" y="895" font-size="14.5" font-weight="700" fill="#1a2230">Ad ignorantiam</text>
+<text x="846" y="912" font-size="12.5" font-weight="400" fill="#5a6478">not proven false, so true</text>
+<polyline points="679,876 679,841" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M679,832 L673,843 L685,843 z" fill="#2563eb"/>
+<polyline points="939,876 939,841" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M939,832 L933,843 L945,843 z" fill="#2563eb"/></svg>

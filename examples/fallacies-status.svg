@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 748" width="1220" height="748" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Where the argument stands: test before each release?</title><desc id="d">A map of an invented argument: three reasons for and three against one claim. On each side one holds, one is not shown yet and one is a fallacy.</desc><rect width="1220" height="748" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">Where the argument stands: test before each release?</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">Read 27 December 2026 · invented example</text>
+<polyline points="40,102 71,102" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M80,102 L69,108 L69,96 z" fill="#2563eb"/>
+<text x="90" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">holds</text>
+<polyline points="150,102 181,102" fill="none" stroke="#8a93a3" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M190,102 L179,108 L179,96 z" fill="#8a93a3"/>
+<text x="200" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">not shown yet</text>
+<polyline points="310,102 355,102" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M364,102 L353,108 L353,96 z" fill="#dc2626"/>
+<circle cx="332" cy="102" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><path d="M327 97l10 10M337 97l-10 10" stroke="#dc2626" stroke-width="2.5"/>
+<text x="374" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">a fallacy</text>
+<rect x="480" y="91" width="30" height="22" rx="11" fill="#15803d" stroke="#15803d"/>
+<path d="M489 102l4 4 7-8" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="518" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">done</text>
+<rect x="580" y="91" width="30" height="22" rx="11" fill="#fdd35c" stroke="#8a5a00"/>
+<circle cx="595" cy="102" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/><path d="M595 96a6 6 0 0 0 0 12z" fill="#1a2230"/>
+<text x="618" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">in progress</text>
+<rect x="720" y="91" width="30" height="22" rx="11" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<circle cx="735" cy="102" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/>
+<text x="758" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">not started</text>
+<text x="40" y="150" font-size="13" font-weight="700" fill="#5a6478" text-anchor="start">FOR</text>
+<text x="870" y="150" font-size="13" font-weight="700" fill="#5a6478" text-anchor="start">AGAINST</text>
+<rect x="40" y="162" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="56" y="189" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Some releases break untested</text>
+<text x="56" y="209" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">two of the last five broke</text>
+<rect x="56" y="220" width="30" height="22" rx="11" fill="#15803d" stroke="#15803d"/>
+<path d="M65 231l4 4 7-8" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="94" y="236" font-size="13" font-weight="400" fill="#1a2230" text-anchor="start">broken releases counted</text>
+<polyline points="350,220 481,220" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M490,220 L479,226 L479,214 z" fill="#2563eb"/>
+<rect x="40" y="298" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="56" y="325" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Testing costs less than repairs</text>
+<text x="56" y="345" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">nobody knows yet</text>
+<rect x="56" y="356" width="30" height="22" rx="11" fill="#fdd35c" stroke="#8a5a00"/>
+<circle cx="71" cy="367" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/><path d="M71 361a6 6 0 0 0 0 12z" fill="#1a2230"/>
+<text x="94" y="372" font-size="13" font-weight="400" fill="#1a2230" text-anchor="start">repair hours counted</text>
+<rect x="56" y="383" width="30" height="22" rx="11" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<circle cx="71" cy="394" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/>
+<text x="94" y="399" font-size="13" font-weight="400" fill="#1a2230" text-anchor="start">test hours counted</text>
+<polyline points="350,356 481,356" fill="none" stroke="#8a93a3" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M490,356 L479,362 L479,350 z" fill="#8a93a3"/>
+<rect x="40" y="434" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="56" y="461" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">All good teams do it</text>
+<text x="56" y="481" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">says who does it, not why</text>
+<polyline points="350,492 481,492" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M490,492 L479,498 L479,486 z" fill="#dc2626"/>
+<circle cx="420" cy="492" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><path d="M415 487l10 10M425 487l-10 10" stroke="#dc2626" stroke-width="2.5"/>
+<text x="420" y="522" font-size="13" font-weight="700" fill="#1a2230" text-anchor="middle">ad populum</text>
+<rect x="870" y="162" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="886" y="189" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Small text fixes need no test</text>
+<text x="886" y="209" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">thirty of them, none broke</text>
+<rect x="886" y="220" width="30" height="22" rx="11" fill="#15803d" stroke="#15803d"/>
+<path d="M895 231l4 4 7-8" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="924" y="236" font-size="13" font-weight="400" fill="#1a2230" text-anchor="start">text fixes checked</text>
+<polyline points="870,220 739,220" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M730,220 L741,214 L741,226 z" fill="#2563eb"/>
+<rect x="870" y="298" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="886" y="325" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Tests slow every release</text>
+<text x="886" y="345" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">nobody has measured it</text>
+<rect x="886" y="356" width="30" height="22" rx="11" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<circle cx="901" cy="367" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/>
+<text x="924" y="372" font-size="13" font-weight="400" fill="#1a2230" text-anchor="start">one release timed</text>
+<polyline points="870,356 739,356" fill="none" stroke="#8a93a3" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M730,356 L741,350 L741,362 z" fill="#8a93a3"/>
+<rect x="870" y="434" width="310" height="116" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="886" y="461" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">You skip tests yourself</text>
+<text x="886" y="481" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">about the person, not the claim</text>
+<polyline points="870,492 739,492" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M730,492 L741,486 L741,498 z" fill="#dc2626"/>
+<circle cx="800" cy="492" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><path d="M795 487l10 10M805 487l-10 10" stroke="#dc2626" stroke-width="2.5"/>
+<text x="800" y="522" font-size="13" font-weight="700" fill="#1a2230" text-anchor="middle">tu quoque</text>
+<rect x="490" y="162" width="240" height="388" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="610" y="300" font-size="18" font-weight="700" fill="#1a2230" text-anchor="middle">Test before</text>
+<text x="610" y="323" font-size="18" font-weight="700" fill="#1a2230" text-anchor="middle">each release</text>
+<text x="610" y="350" font-size="13" font-weight="400" fill="#5a6478" text-anchor="middle">the claim</text>
+<text x="610" y="400" font-size="15" font-weight="700" fill="#1a2230" text-anchor="middle">Not settled yet</text>
+<text x="610" y="420" font-size="13" font-weight="400" fill="#5a6478" text-anchor="middle">one reason holds on each side</text>
+<path d="M40 584H1180" stroke="#cbd5e1"/>
+<text x="40" y="614" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="start">Open points</text>
+<rect x="40" y="630" width="30" height="22" rx="11" fill="#fdd35c" stroke="#8a5a00"/>
+<circle cx="55" cy="641" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/><path d="M55 635a6 6 0 0 0 0 12z" fill="#1a2230"/>
+<text x="80" y="646" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">Repair hours: three of the five releases are counted.</text>
+<rect x="40" y="662" width="30" height="22" rx="11" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<circle cx="55" cy="673" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/>
+<text x="80" y="678" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">Test hours: start when the repair hours are counted, so that both use the same releases.</text>
+<rect x="40" y="694" width="30" height="22" rx="11" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+<circle cx="55" cy="705" r="6" fill="none" stroke="#1a2230" stroke-width="1.5"/>
+<text x="80" y="710" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">Timing one release: needs one release with the tests switched on.</text></svg>

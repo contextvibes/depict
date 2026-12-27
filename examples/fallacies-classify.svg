@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 828" width="1460" height="828" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">37 logical fallacies</title><desc id="d">37 common logical fallacies in five families: relevance, cause and evidence, ambiguity, presumption and formal. Tu quoque is a form of ad hominem.</desc><rect width="1460" height="828" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230">37 logical fallacies, by what goes wrong</text>
+<text x="40" y="74" font-size="16" font-weight="400" fill="#5a6478">The common ones, not a complete list. The five families are one way to see it, not a standard.</text>
+<rect x="40" y="100" width="664" height="692" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="56" y="130" font-size="18" font-weight="700" fill="#2563eb">Relevance</text>
+<text x="56" y="150" font-size="13.5" font-weight="400" fill="#5a6478">the reason given has nothing to do with the claim</text>
+<text x="56" y="178" font-size="13.5" font-weight="700" fill="#1a2230">The “ad …” appeals</text>
+<rect x="56" y="186" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="194" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="205" font-size="14.5" font-weight="700" fill="#1a2230">Ad hominem</text>
+<text x="70" y="222" font-size="12.5" font-weight="400" fill="#5a6478">attacks the person, not the argument</text>
+<rect x="80" y="240" width="286" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="80" y="248" width="4" height="30" fill="#2563eb"/>
+<text x="94" y="259" font-size="14.5" font-weight="700" fill="#1a2230">Tu quoque</text>
+<text x="94" y="276" font-size="12.5" font-weight="400" fill="#5a6478">“you do it too”</text>
+<rect x="56" y="294" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="302" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="313" font-size="14.5" font-weight="700" fill="#1a2230">Ad verecundiam</text>
+<text x="70" y="330" font-size="12.5" font-weight="400" fill="#5a6478">appeals to an irrelevant authority</text>
+<rect x="56" y="348" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="356" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="367" font-size="14.5" font-weight="700" fill="#1a2230">Ad populum</text>
+<text x="70" y="384" font-size="12.5" font-weight="400" fill="#5a6478">many believe it, so it’s true</text>
+<rect x="56" y="402" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="410" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="421" font-size="14.5" font-weight="700" fill="#1a2230">Ad ignorantiam</text>
+<text x="70" y="438" font-size="12.5" font-weight="400" fill="#5a6478">not proven false, so true (or the reverse)</text>
+<rect x="56" y="456" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="464" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="475" font-size="14.5" font-weight="700" fill="#1a2230">Ad consequentiam</text>
+<text x="70" y="492" font-size="12.5" font-weight="400" fill="#5a6478">judges truth by whether the outcome is nice</text>
+<rect x="56" y="510" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="518" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="529" font-size="14.5" font-weight="700" fill="#1a2230">Ad nauseam</text>
+<text x="70" y="546" font-size="12.5" font-weight="400" fill="#5a6478">repeats it until it is accepted</text>
+<rect x="378" y="186" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="194" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="205" font-size="14.5" font-weight="700" fill="#1a2230">Ad baculum</text>
+<text x="392" y="222" font-size="12.5" font-weight="400" fill="#5a6478">a threat instead of a reason</text>
+<rect x="378" y="240" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="248" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="259" font-size="14.5" font-weight="700" fill="#1a2230">Ad misericordiam</text>
+<text x="392" y="276" font-size="12.5" font-weight="400" fill="#5a6478">pity instead of a reason</text>
+<rect x="378" y="294" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="302" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="313" font-size="14.5" font-weight="700" fill="#1a2230">Ad antiquitatem</text>
+<text x="392" y="330" font-size="12.5" font-weight="400" fill="#5a6478">it’s old, so it’s right</text>
+<rect x="378" y="348" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="356" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="367" font-size="14.5" font-weight="700" fill="#1a2230">Ad novitatem</text>
+<text x="392" y="384" font-size="12.5" font-weight="400" fill="#5a6478">it’s new, so it’s better</text>
+<rect x="378" y="402" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="410" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="421" font-size="14.5" font-weight="700" fill="#1a2230">Ad crumenam</text>
+<text x="392" y="438" font-size="12.5" font-weight="400" fill="#5a6478">right because rich</text>
+<rect x="378" y="456" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="464" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="475" font-size="14.5" font-weight="700" fill="#1a2230">Ad lazarum</text>
+<text x="392" y="492" font-size="12.5" font-weight="400" fill="#5a6478">right because poor</text>
+<path d="M67,232 V263 H80" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="56" y="578" font-size="13.5" font-weight="700" fill="#1a2230">Other distractions</text>
+<rect x="56" y="586" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="594" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="605" font-size="14.5" font-weight="700" fill="#1a2230">Straw man</text>
+<text x="70" y="622" font-size="12.5" font-weight="400" fill="#5a6478">refutes a distorted version of the argument</text>
+<rect x="56" y="640" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="648" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="659" font-size="14.5" font-weight="700" fill="#1a2230">Red herring</text>
+<text x="70" y="676" font-size="12.5" font-weight="400" fill="#5a6478">changes the subject</text>
+<rect x="56" y="694" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="56" y="702" width="4" height="30" fill="#2563eb"/>
+<text x="70" y="713" font-size="14.5" font-weight="700" fill="#1a2230">Genetic fallacy</text>
+<text x="70" y="730" font-size="12.5" font-weight="400" fill="#5a6478">judges a claim by its origin</text>
+<rect x="378" y="586" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="594" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="605" font-size="14.5" font-weight="700" fill="#1a2230">No true Scotsman</text>
+<text x="392" y="622" font-size="12.5" font-weight="400" fill="#5a6478">redefines the group to exclude exceptions</text>
+<rect x="378" y="640" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="378" y="648" width="4" height="30" fill="#2563eb"/>
+<text x="392" y="659" font-size="14.5" font-weight="700" fill="#1a2230">Moving the goalposts</text>
+<text x="392" y="676" font-size="12.5" font-weight="400" fill="#5a6478">raises the bar once it is met</text>
+<rect x="720" y="100" width="342" height="450" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="736" y="130" font-size="18" font-weight="700" fill="#0f766e">Cause and evidence</text>
+<text x="736" y="150" font-size="13.5" font-weight="400" fill="#5a6478">the evidence does not carry the claim</text>
+<rect x="736" y="164" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="172" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="183" font-size="14.5" font-weight="700" fill="#1a2230">Post hoc ergo propter hoc</text>
+<text x="750" y="200" font-size="12.5" font-weight="400" fill="#5a6478">after it, so because of it</text>
+<rect x="736" y="218" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="226" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="237" font-size="14.5" font-weight="700" fill="#1a2230">Cum hoc ergo propter hoc</text>
+<text x="750" y="254" font-size="12.5" font-weight="400" fill="#5a6478">correlation taken as causation</text>
+<rect x="736" y="272" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="280" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="291" font-size="14.5" font-weight="700" fill="#1a2230">Hasty generalisation</text>
+<text x="750" y="308" font-size="12.5" font-weight="400" fill="#5a6478">concludes from too few cases</text>
+<rect x="736" y="326" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="334" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="345" font-size="14.5" font-weight="700" fill="#1a2230">Cherry picking</text>
+<text x="750" y="362" font-size="12.5" font-weight="400" fill="#5a6478">shows only the evidence that fits</text>
+<rect x="736" y="380" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="388" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="399" font-size="14.5" font-weight="700" fill="#1a2230">Texas sharpshooter</text>
+<text x="750" y="416" font-size="12.5" font-weight="400" fill="#5a6478">finds the pattern after seeing the data</text>
+<rect x="736" y="434" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="442" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="453" font-size="14.5" font-weight="700" fill="#1a2230">Gambler’s fallacy</text>
+<text x="750" y="470" font-size="12.5" font-weight="400" fill="#5a6478">expects independent events to “even out”</text>
+<rect x="736" y="488" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="496" width="4" height="30" fill="#0f766e"/>
+<text x="750" y="507" font-size="14.5" font-weight="700" fill="#1a2230">Base rate neglect</text>
+<text x="750" y="524" font-size="12.5" font-weight="400" fill="#5a6478">ignores how common something is</text>
+<rect x="720" y="566" width="342" height="234" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="736" y="596" font-size="18" font-weight="700" fill="#b45309">Ambiguity</text>
+<text x="736" y="616" font-size="13.5" font-weight="400" fill="#5a6478">the meaning slips</text>
+<rect x="736" y="630" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="638" width="4" height="30" fill="#b45309"/>
+<text x="750" y="649" font-size="14.5" font-weight="700" fill="#1a2230">Equivocation</text>
+<text x="750" y="666" font-size="12.5" font-weight="400" fill="#5a6478">a word shifts meaning mid-argument</text>
+<rect x="736" y="684" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="692" width="4" height="30" fill="#b45309"/>
+<text x="750" y="703" font-size="14.5" font-weight="700" fill="#1a2230">Composition</text>
+<text x="750" y="720" font-size="12.5" font-weight="400" fill="#5a6478">true of the parts, so true of the whole</text>
+<rect x="736" y="738" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="736" y="746" width="4" height="30" fill="#b45309"/>
+<text x="750" y="757" font-size="14.5" font-weight="700" fill="#1a2230">Division</text>
+<text x="750" y="774" font-size="12.5" font-weight="400" fill="#5a6478">true of the whole, so true of the parts</text>
+<rect x="1078" y="100" width="342" height="342" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="1094" y="130" font-size="18" font-weight="700" fill="#7c3aed">Presumption</text>
+<text x="1094" y="150" font-size="13.5" font-weight="400" fill="#5a6478">something unproven is slipped in</text>
+<rect x="1094" y="164" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="172" width="4" height="30" fill="#7c3aed"/>
+<text x="1108" y="183" font-size="14.5" font-weight="700" fill="#1a2230">Begging the question</text>
+<text x="1108" y="200" font-size="12.5" font-weight="400" fill="#5a6478">assumes the conclusion</text>
+<rect x="1094" y="218" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="226" width="4" height="30" fill="#7c3aed"/>
+<text x="1108" y="237" font-size="14.5" font-weight="700" fill="#1a2230">False dilemma</text>
+<text x="1108" y="254" font-size="12.5" font-weight="400" fill="#5a6478">offers two options when there are more</text>
+<rect x="1094" y="272" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="280" width="4" height="30" fill="#7c3aed"/>
+<text x="1108" y="291" font-size="14.5" font-weight="700" fill="#1a2230">Loaded question</text>
+<text x="1108" y="308" font-size="12.5" font-weight="400" fill="#5a6478">has an unproven assumption built in</text>
+<rect x="1094" y="326" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="334" width="4" height="30" fill="#7c3aed"/>
+<text x="1108" y="345" font-size="14.5" font-weight="700" fill="#1a2230">Slippery slope</text>
+<text x="1108" y="362" font-size="12.5" font-weight="400" fill="#5a6478">an unsupported chain of consequences</text>
+<rect x="1094" y="380" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="388" width="4" height="30" fill="#7c3aed"/>
+<text x="1108" y="399" font-size="14.5" font-weight="700" fill="#1a2230">Special pleading</text>
+<text x="1108" y="416" font-size="12.5" font-weight="400" fill="#5a6478">claims an exemption without a reason</text>
+<rect x="1078" y="458" width="342" height="288" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
+<text x="1094" y="488" font-size="18" font-weight="700" fill="#be123c">Formal</text>
+<text x="1094" y="508" font-size="13.5" font-weight="400" fill="#5a6478">the structure itself is invalid</text>
+<rect x="1094" y="522" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="530" width="4" height="30" fill="#be123c"/>
+<text x="1108" y="541" font-size="14.5" font-weight="700" fill="#1a2230">Affirming the consequent</text>
+<text x="1108" y="558" font-size="12.5" font-weight="400" fill="#5a6478">if A then B; B; so A</text>
+<rect x="1094" y="576" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="584" width="4" height="30" fill="#be123c"/>
+<text x="1108" y="595" font-size="14.5" font-weight="700" fill="#1a2230">Denying the antecedent</text>
+<text x="1108" y="612" font-size="12.5" font-weight="400" fill="#5a6478">if A then B; not A; so not B</text>
+<rect x="1094" y="630" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="638" width="4" height="30" fill="#be123c"/>
+<text x="1108" y="649" font-size="14.5" font-weight="700" fill="#1a2230">Undistributed middle</text>
+<text x="1108" y="666" font-size="12.5" font-weight="400" fill="#5a6478">all A are C; all B are C; so all A are B</text>
+<rect x="1094" y="684" width="310" height="46" rx="8" fill="#fff" stroke="#cbd5e1"/><rect x="1094" y="692" width="4" height="30" fill="#be123c"/>
+<text x="1108" y="703" font-size="14.5" font-weight="700" fill="#1a2230">Fallacy fallacy</text>
+<text x="1108" y="720" font-size="12.5" font-weight="400" fill="#5a6478">bad argument for it, so it is false</text></svg>

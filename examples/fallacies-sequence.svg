@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 790" width="1240" height="790" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How fallacies pass through a conversation, and how to answer them</title><desc id="d">Ana, Ben and Cleo discuss testing before a release in nine messages. Three are fallacies: straw man, tu quoque and ad populum. Each is answered by going back to the claim.</desc><rect width="1240" height="790" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">How fallacies pass through a conversation, and how to answer them</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">An invented example. Time runs down; each arrow is one thing said to one person.</text>
+<polyline points="40,102 67,102" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M76,102 L65,108 L65,96 z" fill="#2563eb"/>
+<text x="86" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">fair move</text>
+<polyline points="190,102 217,102" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M226,102 L215,108 L215,96 z" fill="#dc2626"/>
+<text x="236" y="107" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="start">fallacy</text>
+<path d="M170,172 V760" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="105" y="132" width="130" height="40" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="170" y="158" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">Ana</text>
+<path d="M620,172 V760" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="555" y="132" width="130" height="40" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="620" y="158" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">Ben</text>
+<path d="M1070,172 V760" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="1005" y="132" width="130" height="40" rx="10" fill="#fff" stroke="#94a3b8"/>
+<text x="1070" y="158" font-size="15.5" font-weight="700" fill="#1a2230" text-anchor="middle">Cleo</text>
+<text x="395.0" y="214" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">1  “Test before each release: two of the last five broke.”</text>
+<polyline points="170,222 611,222" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M620,222 L609,228 L609,216 z" fill="#2563eb"/>
+<text x="395.0" y="240" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">claim with a reason</text>
+<text x="395.0" y="276" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">2  “So you want to stop releasing altogether?”</text>
+<polyline points="620,284 179,284" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M170,284 L181,278 L181,290 z" fill="#dc2626"/>
+<text x="395.0" y="302" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle">Straw man</text>
+<text x="395.0" y="338" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">3  “No. Test first, then release.”</text>
+<polyline points="170,346 611,346" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M620,346 L609,352 L609,340 z" fill="#2563eb"/>
+<text x="395.0" y="364" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">restates the claim</text>
+<text x="395.0" y="400" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">4  “You skipped the tests yourself last month.”</text>
+<polyline points="620,408 179,408" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M170,408 L181,402 L181,414 z" fill="#dc2626"/>
+<text x="395.0" y="426" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle">Tu quoque</text>
+<text x="395.0" y="462" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">5  “True, and that release broke. That is my point.”</text>
+<polyline points="170,470 611,470" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M620,470 L609,476 L609,464 z" fill="#2563eb"/>
+<text x="395.0" y="488" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">back to the claim</text>
+<text x="845.0" y="524" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">6  “Nobody else here tests, so it is fine.”</text>
+<polyline points="1070,532 629,532" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M620,532 L631,526 L631,538 z" fill="#dc2626"/>
+<text x="845.0" y="550" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle">Ad populum</text>
+<text x="845.0" y="586" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">7  “That shows what people do, not that it works.”</text>
+<polyline points="620,594 1061,594" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M1070,594 L1059,600 L1059,588 z" fill="#2563eb"/>
+<text x="845.0" y="612" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">names the gap</text>
+<text x="845.0" y="648" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">8  “Fair. Then try it for five releases and count.”</text>
+<polyline points="1070,656 629,656" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M620,656 L631,650 L631,662 z" fill="#2563eb"/>
+<text x="845.0" y="674" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">proposes a test</text>
+<text x="395.0" y="710" font-size="13.5" font-weight="400" fill="#1a2230" text-anchor="middle">9  “Agreed: five releases, then we look again.”</text>
+<polyline points="620,718 179,718" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M170,718 L181,712 L181,724 z" fill="#2563eb"/>
+<text x="395.0" y="736" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">settles on evidence</text></svg>
