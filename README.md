@@ -147,9 +147,10 @@ One topic, logical fallacies, in eleven forms. The question picks the form, not 
 | Where does this argument stand? | [status](examples/fallacies-status.svg), an invented argument |
 
 They show the look, not what this version of the prompt produces, and not every rule: they don't carry the sentence
-that the prompt asks for without a text, and the status example shows no mark for a fault. An AI made them with
-scripts, in several rounds of correction, and most are older than the prompt. It drew the content from general
-knowledge, not from one source, and there is no single agreed list of fallacies.
+that the prompt asks for without a text. In the status example a fault stands on a line, a dashed red one with a
+cross, but no step has the mark for a fault. An AI made them with scripts, in several rounds of correction, and most
+are older than the prompt. It drew the content from general knowledge, not from one source, and there is no single
+agreed list of fallacies.
 
 ## What we know, and what we don't
 
