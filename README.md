@@ -42,14 +42,14 @@ blocks of code.
 
 This folder is also an [agent skill](https://agentskills.io/specification). Its small [SKILL.md](SKILL.md) says
 when to use Depict, and tells the agent to read `PROMPT.md` before it draws. As a skill, Depict has a name you can
-call, can start by itself, and brings the example pictures along. We have not measured whether it draws better that
-way.
+call, `draw-diagram`, can start by itself, and brings the example pictures along. We have not measured whether it
+draws better that way.
 
-1. Put the **whole folder** in the skills folder of your agent, under the name `depict`. For Claude Code and all
-   your projects:
+1. Put the **whole folder** in the skills folder of your agent, under the name `draw-diagram`. For Claude Code and
+   all your projects:
 
    ```bash
-   git clone https://github.com/contextvibes/depict ~/.claude/skills/depict
+   git clone https://github.com/contextvibes/depict ~/.claude/skills/draw-diagram
    ```
 
    For another agent or one project, change the last part to a folder from this table. A ZIP from GitHub unpacks
@@ -57,27 +57,27 @@ way.
 
    | Agent | For one project | For all your projects |
    |---|---|---|
-   | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/depict` | `~/.claude/skills/depict` |
-   | [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/depict` | `~/.agents/skills/depict` |
+   | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/draw-diagram` | `~/.claude/skills/draw-diagram` |
+   | [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/draw-diagram` | `~/.agents/skills/draw-diagram` |
 
-2. Check that your agent knows it. In Claude Code, `/skills` should list `depict`. We needed no restart.
-3. Ask for a diagram in your own words, or call it by name: `/depict` in Claude Code, `$depict` in Codex. Point it
-   at your text if you have one, and say who the diagram is for and what they should be able to do with it.
+2. Check that your agent knows it. In Claude Code, `/skills` should list `draw-diagram`. We needed no restart.
+3. Ask for a diagram in your own words, or call it by name: `/draw-diagram` in Claude Code, `$draw-diagram` in Codex.
+   Point it at your text if you have one, and say who the diagram is for and what they should be able to do with it.
 4. Compare the result with your text, and say where you disagree.
 
 For Codex we tested only that the folder arrives, not that the skill works there.
 
 **It may also start when you didn't ask for a diagram,** if your question is about how several things hang
-together. If you don't want that in Claude Code, add the line `disable-model-invocation: true` under `name: depict`
-in your copy of `SKILL.md`: then it starts only when you type `/depict`. In Codex, set `allow_implicit_invocation` to
-`false` under `policy`, in a file `agents/openai.yaml` in the same folder. Both come from the documentation; we have
-not tried them.
+together. If you don't want that in Claude Code, add the line `disable-model-invocation: true` under
+`name: draw-diagram` in your copy of `SKILL.md`: then it starts only when you type `/draw-diagram`. In Codex, set
+`allow_implicit_invocation` to `false` under `policy`, in a file `agents/openai.yaml` in the same folder. Both come from
+the documentation; we have not tried them.
 
 The GitHub CLI can do step 1 from a copy on your computer. This is for Claude Code and all your projects; for Codex,
 use `--agent codex`:
 
 ```bash
-gh skill install path/to/depict depict --from-local --agent claude-code --scope user
+gh skill install path/to/depict draw-diagram --from-local --agent claude-code --scope user
 ```
 
 The CLI writes the path it copied from into the installed `SKILL.md`. It can't install Depict straight from GitHub: we

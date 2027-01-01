@@ -2,6 +2,12 @@
 
 The version of Depict is in the first lines of [PROMPT.md](PROMPT.md).
 
+## Not released yet
+
+- **The skill has a new name: `draw-diagram`.** It was called `depict`, which did not say what it does. The project and
+  the prompt are still called Depict, and no drawing rule changed. If you installed it as `depict`, rename that folder
+  to `draw-diagram` and run `git pull` in it: a skill must have the same name as its folder.
+
 ## 0.3.0, 27 December 2026
 
 The first release. The drawing rules are those of the last draft, 0.2.2, word for word, with one added. 1.0 stays
