@@ -53,7 +53,10 @@ draws better that way.
    ```
 
    For another agent or one project, change the last part to a folder from this table. A ZIP from GitHub unpacks
-   under another name, such as `depict-main`: rename it. To update a clone, run `git pull` in it.
+   under another name, such as `depict-main`: rename it. To update this clone, run `git pull` in it. If you changed
+   a file that the new version changes too, git refuses and keeps your change: make a new clone, and carry your change
+   over. A clone of one version, made with `--branch v0.5.0`, stays at that version, also when `git pull` says
+   "Already up to date": make a new clone.
 
    | Agent | For one project | For all your projects |
    |---|---|---|
@@ -196,8 +199,8 @@ people have shown that they can use the pictures.
 - Whether a person can find mistakes with the stats. Only AI readers tried.
 - Whether a person can do what a picture was made for, which is the goal.
 - Whether 0.3.0 draws better than an AI without it, or than the older text.
-- The skill at work in a real client. Claude Code listed it and loaded `SKILL.md`, but we have not drawn with it
-  there, nor seen it start by itself.
+- How often the skill starts by itself, and how well it does in daily use. We tried version 0.4.0
+  [four times in Claude Code](docs/test-2027-01-01.md#in-claude-code), beside our older skill.
 - Any other client, models of other companies, and installing it from GitHub with an installer such as `npx skills`.
 
 [The background](docs/background.md) explains the ideas, the three levels of instruction, and where it all
