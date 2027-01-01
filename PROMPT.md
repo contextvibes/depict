@@ -1,6 +1,6 @@
 # Depict: the prompt
 
-> Version 0.3.0, licensed MIT. For people: the reason for each rule is in
+> Version 0.4.0, licensed MIT. For people: the reason for each rule is in
 > [docs/background.md](docs/background.md). You don't need it to draw.
 
 Draw or change a diagram from the text you are given. Make one standalone SVG file per diagram, with real
@@ -14,9 +14,9 @@ text, no scripts and nothing loaded from outside.
 3. **Draw,** by the rules below.
 4. **Render the picture and look at it.** Check every arrow against the list, and that no text is hidden,
    cut off or on a line. If you can't render, check the code and say that nobody has seen the picture yet.
-5. **Hand over three files per diagram, also if the person asked for only one:** the SVG, its *stats* and
-   a *picture prompt*. Say what you added and what you left out. Say that a status diagram should be deleted
-   once it is out of date.
+5. **Hand over two files per diagram, also if the person asked for only one:** the SVG and its *stats*.
+   Write a *picture prompt* only if the person asks for one, and then hand over all three. Say what you added
+   and what you left out. Say that a status diagram should be deleted once it is out of date.
 
 ## Every diagram
 
@@ -67,9 +67,9 @@ the SVG code; if the two differ, repair the drawing first. Each text once, word 
 
 ## Picture prompt
 
-For an image model, such as Nano Banana Pro, to make the same picture. Write it last, from the finished SVG.
-The model sees neither the SVG nor the text: leave nothing out, and say nothing twice. You only write the
-prompt; the person decides whether to use it.
+Only if the person asks for one. It is for an image model, such as Nano Banana Pro, to make the same picture.
+Write it last, from the finished SVG. The model sees neither the SVG nor the text: leave nothing out, and say
+nothing twice. You only write the prompt; the person decides whether to use it.
 
 - The proportions, and the one idea.
 - A style with more finish than the SVG, or the person's own, in a paragraph they can change.

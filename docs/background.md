@@ -63,7 +63,8 @@ a draft found it. **Style** is taste, which a model can't know.
 | Say so if you can't render | Otherwise a checked and an unchecked picture look the same | Review |
 | Say what you added and left out | The reader can then disagree with it | Reasoned |
 | Delete an old status diagram | It still looks current when it no longer is | Reasoned |
-| All three files, also if asked for one | Two agents left some out, because the person had asked for one picture or one prompt | Seen |
+| The SVG and its stats, also if asked for one file | Two agents left files out, because the person had asked for one picture or one prompt | Seen |
+| A picture prompt only if asked for | It holds every text in the diagram, and whoever runs the image model gets those. In two places where we use Depict we had added this rule by hand | Reasoned |
 | A name and one line in each box, each thing once | The fuller pictures were not chosen | Seen, weakly |
 | One sentence on what is not from the text | One conclusion had no mark; notes at every box confused the judge | Seen |
 | Written without "I" or "my" | Readers asked who "I" was | Seen |
@@ -85,11 +86,14 @@ a draft found it. **Style** is taste, which a model can't know.
 | One idea, one meaning per colour, places, nothing added, the counts at the end | They come from that same prompt, whose picture had the look we wanted, and Google advises much of the same. They did not prevent mistakes: the image model still lost a line and added two texts | Reasoned |
 | More finish than the SVG | Otherwise there is no reason to use an image model | Reasoned |
 
-## Why three files
+## Why the stats, and a picture prompt if you ask
 
 An SVG is exact: you can search it, change it and check it. An image model can give a picture more finish, but
 it can also lose an arrow or invent a word. So the SVG stays the exact version, the picture prompt asks for the
 finished one, and the stats let you compare the two.
+
+Version 0.3.0 wrote a picture prompt for every diagram. But it holds every text in the diagram, and a diagram can hold
+things that should not go to an outside image model. So since 0.4.0 you have to ask for it.
 
 The stats have a limit. They come from the model that drew the picture, so they tell you whether a new version
 matches the SVG, not whether the SVG is true to your text. We tried to change that by asking for an outline in

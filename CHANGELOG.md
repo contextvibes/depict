@@ -2,11 +2,23 @@
 
 The version of Depict is in the first lines of [PROMPT.md](PROMPT.md).
 
-## Not released yet
+## 0.4.0, 1 January 2027
 
 - **The skill has a new name: `draw-diagram`.** It was called `depict`, which did not say what it does. The project and
-  the prompt are still called Depict, and no drawing rule changed. If you installed it as `depict`, rename that folder
-  to `draw-diagram` and run `git pull` in it: a skill must have the same name as its folder.
+  the prompt are still called Depict. A skill must have the same name as its folder, so this update takes more than
+  a `git pull`:
+  1. Install it again, as `draw-diagram`, by the steps in the [README](README.md#install-the-skill).
+  2. Carry over what you changed in your old copy, such as your own colours.
+  3. Delete the folder `depict`.
+
+  If you cloned it as the README says and changed nothing, you can also rename the folder `depict` to `draw-diagram` and
+  run `git pull` in it.
+- **Changed:** you get a picture prompt only if you ask for one. Before, Depict wrote one for every diagram. It holds
+  every text in the diagram, so whoever runs the image model gets those too. You still get the SVG and its stats every
+  time, also when you ask for a picture prompt.
+- **New:** [test notes](docs/test-2027-01-01.md) on both changes.
+
+The drawing rules are those of 0.3.0, word for word.
 
 ## 0.3.0, 27 December 2026
 

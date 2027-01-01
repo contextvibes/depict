@@ -14,17 +14,17 @@ marking what it made up itself. Depict holds those things and leaves out the res
 
 ## How to use it
 
-There are two ways. Both use the same rules, in [PROMPT.md](PROMPT.md), and both give you three files for each
-diagram:
+There are two ways. Both use the same rules, in [PROMPT.md](PROMPT.md), and both give you two files for each
+diagram, and a third if you ask for it:
 
 - **The diagram,** as an SVG file. It opens in a browser and is complete by itself. If you get code instead, save it
   as `diagram.svg`.
 - **Its stats,** to check the diagram or another version of it: how many items, connections, arrowheads and dashed
   connections it has, every text word for word, and what each colour, mark and icon means.
-- **A picture prompt,** in case you want an image model, such as Nano Banana Pro, to make a version with more finish.
-  Depict only writes it. You decide whether to use it.
+- **A picture prompt,** only if you ask for one: for an image model, such as Nano Banana Pro, to make a version with
+  more finish. It holds every text in your diagram. Depict only writes it. You decide whether to use it.
 
-If you only want the diagram, you can ignore the other two.
+If you only want the diagram, you can ignore the stats.
 
 ### Paste the prompt
 
@@ -35,8 +35,8 @@ If you only want the diagram, you can ignore the other two.
 
 In a coding agent, point it at `PROMPT.md` in this folder, so that it can also open the example pictures.
 You can also paste only the prompt. We tested that with a draft, version 0.2.0, on one model (Claude Sonnet) and two
-invented texts. We tried it once more with the stats and the picture prompt: a chat without tools gave all three as
-blocks of code.
+invented texts. We tried it once more with version 0.3.0, which wrote a picture prompt every time: a chat without tools
+gave all three files as blocks of code.
 
 ### Install the skill
 
@@ -108,7 +108,8 @@ an arrow or invent a word. Google says of Nano Banana Pro that small text, fine 
 wrong, and that you should always check diagrams
 ([source](https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/)).
 
-1. Read the picture prompt. It holds every text in your diagram, so whoever runs the image model gets those too.
+1. Ask for a picture prompt, and read it. It holds every text in your diagram, so whoever runs the image model gets
+   those too.
 2. Change its paragraph on style if you want another look.
 3. Give it to the image model. It needs nothing else.
 4. Check the new picture with the stats. Count the items, connections, arrowheads and dashed connections,
@@ -146,8 +147,9 @@ source, and there is no single agreed list of fallacies.
 
 ## What we know, and what we don't
 
-Version 0.3.0 has the drawing rules of the last draft, 0.2.2, and one more, for when there is no text. The stats and
-the picture prompt are new. 1.0 stays reserved until people have shown that they can use the pictures.
+Version 0.4.0 draws by the same rules as 0.3.0. Two things changed: the skill is called `draw-diagram`, and you get a
+picture prompt only if you ask for one. [We tried both](docs/test-2027-01-01.md) in a few runs. The results below are
+of 0.3.0 and the drafts. 1.0 stays reserved until people have shown that they can use the pictures.
 [Our tests](docs/test-2026-12-27.md) were small, and only Claude models followed the prompt in them.
 
 **The drafts:**
