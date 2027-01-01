@@ -7,6 +7,8 @@ license: MIT
 # Depict
 
 Before you draw, read [PROMPT.md](PROMPT.md) in this folder, in full, and follow it. It holds every rule for
-drawing; this file holds none.
+drawing; this file holds none. Then open one example, the one for your type, and no other:
+[fallacies-journey.svg](examples/fallacies-journey.svg) (explain) or
+[fallacies-status.svg](examples/fallacies-status.svg) (status). If you draw both types, open both.
 
-If you can't open it, say so and don't draw from memory.
+If you can't open `PROMPT.md`, say so and don't draw from memory.

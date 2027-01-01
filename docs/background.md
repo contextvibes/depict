@@ -66,7 +66,10 @@ a draft found it. **Style** is taste, which a model can't know.
 | The SVG and its stats, also if asked for one file | Two agents left files out, because the person had asked for one picture or one prompt | Seen |
 | A picture prompt only if asked for | It holds every text in the diagram, and whoever runs the image model gets those. In two places where we use Depict we had added this rule by hand | Reasoned |
 | A name and one line in each box, each thing once | The fuller pictures were not chosen | Seen, weakly |
+| Open one example before drawing, and which one | The example shows the look better than words do. When it was the last sentence of *Look*, and optional, none of six agents (Haiku and Sonnet) opened one. When only the prompt named the picture, two of four took another one, by its file name | [Seen](test-2027-01-01-look.md) |
+| The main idea under the title of an *explain* diagram | Without the rule, that line went to what was not from the text, or even said that nothing was added | [Seen](test-2027-01-01-look.md) |
 | One sentence on what is not from the text | One conclusion had no mark; notes at every box confused the judge | Seen |
+| That sentence at the bottom, in small type | Under the title it took the place of the main idea | [Seen](test-2027-01-01-look.md) |
 | Written without "I" or "my" | Readers asked who "I" was | Seen |
 | Explain every icon | A person icon was left unexplained twice | Seen |
 | Arrowheads as their own shapes | They vanished in one viewer | Seen |
@@ -107,8 +110,9 @@ a name to call, a description from which an agent decides when to use Depict, a 
 pictures beside it. When to start belongs to the third level above: a model can't know it. We have not measured
 whether the drawings get better by it.
 
-It holds no drawing rules, so there is one set of rules to keep, and the prompt still works when you paste it on
-its own. The price is an extra step: the agent has to open `PROMPT.md` itself. In
+It names the example picture to open, as the prompt does too, because agents pick a picture while they are still
+reading. It holds no rules for the drawing itself, so there is one set of rules to keep, and the prompt still works
+when you paste it on its own. The price is an extra step: the agent has to open `PROMPT.md` itself. In
 [our test](test-2026-12-27.md#whether-the-agent-reads-the-prompt) all nine agents did.
 
 ## Questions that help people

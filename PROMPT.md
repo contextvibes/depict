@@ -1,6 +1,6 @@
 # Depict: the prompt
 
-> Version 0.4.0, licensed MIT. For people: the reason for each rule is in
+> Version 0.5.0, licensed MIT. For people: the reason for each rule is in
 > [docs/background.md](docs/background.md). You don't need it to draw.
 
 Draw or change a diagram from the text you are given. Make one standalone SVG file per diagram, with real
@@ -11,7 +11,9 @@ text, no scripts and nothing loaded from outside.
 2. **List every item and every connection in the text,** with its direction. Draw only what is on the list.
    Show what the text leaves open as unknown. **If there is no text,** list what you know, and put this under
    the title, in the language of the diagram: "Drawn from an AI's general knowledge, not from a source."
-3. **Draw,** by the rules below.
+3. **Open the example of your type first,** if you can open files: `examples/fallacies-journey.svg` (explain) or
+   `examples/fallacies-status.svg` (status). Take its look, unless the person has a style of their own, and never
+   its content. Then **draw,** by the rules below.
 4. **Render the picture and look at it.** Check every arrow against the list, and that no text is hidden,
    cut off or on a line. If you can't render, check the code and say that nobody has seen the picture yet.
 5. **Hand over two files per diagram, also if the person asked for only one:** the SVG and its *stats*.
@@ -21,16 +23,17 @@ text, no scripts and nothing loaded from outside.
 ## Every diagram
 
 - Put a name and one line of detail in each box. Say each thing once.
-- Under the title, say in one sentence which groups or conclusions are not from the text. Write it for a
-  reader who knows neither you nor the text, without "I" or "my".
+- If a group or conclusion is not from the text, say which in one sentence at the bottom, in small type. Write it
+  for a reader who knows neither you nor the text, without "I" or "my".
 - Explain every icon in a legend, and every kind of line or mark if there are two or more.
 - Draw each arrowhead as its own shape, never as an SVG `marker`: some viewers leave markers out.
 - Number steps only if the text gives their order.
 
 ## Explain
 
+- Under the title, say the main idea in one sentence.
 - Main path: solid blue `#2563eb`. Way back: solid grey `#64748b`. What goes wrong: dashed red `#dc2626`.
-- Show who acts with a small icon: a person, an agent or code.
+- Show who acts with a small icon: a person in orange `#d97706`, an agent or code in dark grey `#475569`.
 
 ## Status
 
@@ -48,10 +51,9 @@ text, no scripts and nothing loaded from outside.
 
 ## Look
 
-Use the person's own style if they have one. Otherwise: white background, thin borders `#94a3b8`, groups on
-`#f6f8fb`, text `#1a2230`, details `#5a6478`, font `Helvetica, Arial, sans-serif`. If you can open them, take
-the look, never the content, from `examples/fallacies-journey.svg` (explain) and
-`examples/fallacies-status.svg` (status).
+Use the person's own style if they have one. Otherwise that of the example. In words: white background, thin
+borders `#94a3b8`, groups on `#f6f8fb`, names and labels bold in `#1a2230`, details in `#5a6478`, font
+`Helvetica, Arial, sans-serif`.
 
 ## Stats
 

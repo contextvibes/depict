@@ -86,8 +86,9 @@ source of another installer, `npx skills`, does look at the top, but we have not
 
 ### Your own style
 
-Change the colours in `PROMPT.md`, and its part *Look*. The last sentence of *Look* sends the agent to two pictures
-in our style: put your own there, or delete it. If you installed the skill, change the copy in your skills folder.
+Change the colours in `PROMPT.md`, and its part *Look*. The agent takes most of the look from one of two pictures,
+`fallacies-journey.svg` and `fallacies-status.svg` in the folder `examples`: put pictures of your own there, under the
+same names. If you installed the skill, change the copy in your skills folder.
 
 ### Check the picture
 
@@ -147,9 +148,12 @@ source, and there is no single agreed list of fallacies.
 
 ## What we know, and what we don't
 
-Version 0.4.0 draws by the same rules as 0.3.0. Two things changed: the skill is called `draw-diagram`, and you get a
-picture prompt only if you ask for one. [We tried both](docs/test-2027-01-01.md) in a few runs. The results below are
-of 0.3.0 and the drafts. 1.0 stays reserved until people have shown that they can use the pictures.
+In version 0.5.0 the agent looks at an example picture before it draws, and under the title of an *explain* diagram
+stands its main idea. [In a small test](docs/test-2027-01-01-look.md) one person, who also designed the style, saw
+four pairs without knowing which was which, and chose its drawings over those of our older skill every time. In version
+0.4.0 the skill got its name, `draw-diagram`, and the picture prompt became something you ask for. [We tried
+both](docs/test-2027-01-01.md) in a few runs. The results below are of 0.3.0 and the drafts. 1.0 stays reserved until
+people have shown that they can use the pictures.
 [Our tests](docs/test-2026-12-27.md) were small, and only Claude models followed the prompt in them.
 
 **The drafts:**

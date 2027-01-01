@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1630 664" width="1630" height="664" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How a claim becomes something we accept</title><desc id="d">Five stages: claim, question, reason, check, outcome. A reason that fails is replaced; if none is left, the claim is set aside. New evidence reopens the question.</desc><rect width="1630" height="664" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">How a claim becomes something we accept</text>
-<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">A claim is accepted only when a reason holds, and only until better evidence turns up. The stages, and which fallacy strikes where, are one way to see it, not a standard.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1630 692" width="1630" height="692" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How a claim becomes something we accept</title><desc id="d">Five stages: claim, question, reason, check, outcome. A reason that fails is replaced; if none is left, the claim is set aside. New evidence reopens the question.</desc><rect width="1630" height="692" fill="#fff"/><text x="40" y="46" font-size="26" font-weight="700" fill="#1a2230" text-anchor="start">How a claim becomes something we accept</text>
+<text x="40" y="72" font-size="16" font-weight="400" fill="#5a6478" text-anchor="start">A claim is accepted only when a reason holds, and only until better evidence turns up.</text>
 <rect x="40" y="100" width="294" height="440" rx="12" fill="#f6f8fb" stroke="#cbd5e1"/>
 <text x="60" y="132" font-size="18" font-weight="700" fill="#1a2230" text-anchor="start">Claim</text>
 <text x="60" y="154" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="start">what do you say?</text>
@@ -78,4 +78,5 @@
 <polyline points="800,632 841,632" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M850,632 L839,638 L839,626 z" fill="#dc2626"/>
 <text x="860" y="636" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="start">a reason fails</text>
 <text x="990" y="636" font-size="13.5" font-weight="400" fill="#dc2626" text-anchor="start">red words</text>
-<text x="1058" y="636" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="start">fallacies that often strike at this stage</text></svg>
+<text x="1058" y="636" font-size="13.5" font-weight="400" fill="#5a6478" text-anchor="start">fallacies that often strike at this stage</text>
+<text x="40" y="670" font-size="13" font-weight="400" fill="#5a6478" text-anchor="start">The stages, and which fallacy strikes where, are one way to see it, not a standard.</text></svg>

@@ -2,6 +2,22 @@
 
 The version of Depict is in the first lines of [PROMPT.md](PROMPT.md).
 
+## 0.5.0, 1 January 2027
+
+The agent now looks at an example before it draws. In a blind choice between four pairs, one person chose these
+drawings over those of an older skill of ours four times out of four.
+
+- **Changed:** the agent opens one example picture before it draws, or two if you ask for both types.
+  [SKILL.md](SKILL.md) and step 3 of the prompt say which: `fallacies-journey.svg` for *explain*,
+  `fallacies-status.svg` for *status*. Before, this was the last sentence of the part *Look*, and optional, and agents
+  with a smaller model skipped it.
+- **New rule:** under the title of an *explain* diagram stands its main idea. What is not from the text now goes to the
+  bottom, in small type, and only if there is something to say. Check that line: in one of four drawings it was wrong.
+- **Changed:** the prompt gives the two colours of the icons, and says that names and labels are bold.
+- **New:** [test notes](docs/test-2027-01-01-look.md).
+
+**If you have a style of your own,** replace those two example pictures, under the same names.
+
 ## 0.4.0, 1 January 2027
 
 - **The skill has a new name: `draw-diagram`.** It was called `depict`, which did not say what it does. The project and
