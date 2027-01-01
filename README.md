@@ -34,9 +34,10 @@ If you only want the diagram, you can ignore the stats.
 4. Compare the result with your text, and say where you disagree.
 
 In a coding agent, point it at `PROMPT.md` in this folder, so that it can also open the example pictures.
-You can also paste only the prompt. We tested that with a draft, version 0.2.0, on one model (Claude Sonnet) and two
-invented texts. We tried it once more with version 0.3.0, which wrote a picture prompt every time: a chat without tools
-gave all three files as blocks of code.
+You can also paste only the prompt. Then the AI can't open an example, and everything below on the gain of 0.5.0
+comes from agents that could. We tested pasting with a draft, version 0.2.0, on one model (Claude Sonnet) and two
+invented texts. We tried it once more with version 0.3.0, which wrote a picture prompt every time: a chat without
+tools gave all three files as blocks of code.
 
 ### Install the skill
 
@@ -145,19 +146,21 @@ One topic, logical fallacies, in eleven forms. The question picks the form, not 
 | How do five lookalikes differ? | [compare](examples/fallacies-compare.svg) |
 | Where does this argument stand? | [status](examples/fallacies-status.svg), an invented argument |
 
-They show the look, not what this version of the prompt produces. An AI made them with scripts, in several
-rounds of correction, and most are older than the prompt. It drew the content from general knowledge, not from one
-source, and there is no single agreed list of fallacies.
+They show the look, not what this version of the prompt produces, and not every rule: they don't carry the sentence
+that the prompt asks for without a text, and the status example shows no mark for a fault. An AI made them with
+scripts, in several rounds of correction, and most are older than the prompt. It drew the content from general
+knowledge, not from one source, and there is no single agreed list of fallacies.
 
 ## What we know, and what we don't
 
 In version 0.5.0 the agent looks at an example picture before it draws, and under the title of an *explain* diagram
 stands its main idea. [In a small test](docs/test-2027-01-01-look.md) one person, who also designed the style, saw
-four pairs without knowing which was which, and chose its drawings over those of our older skill every time. In version
-0.4.0 the skill got its name, `draw-diagram`, and the picture prompt became something you ask for. [We tried
-both](docs/test-2027-01-01.md) in a few runs. The results below are of 0.3.0 and the drafts. 1.0 stays reserved until
-people have shown that they can use the pictures.
-[Our tests](docs/test-2026-12-27.md) were small, and only Claude models followed the prompt in them.
+four pairs without knowing which was which, and chose its drawings over those of our older skill every time. Four AI
+checkers, asked which drawing they would hand over, chose each skill twice. In version 0.4.0 the skill got its name,
+`draw-diagram`, and the picture prompt became something you ask for. [We tried both](docs/test-2027-01-01.md) in a
+few runs. The results below are of 0.3.0 and the drafts. 1.0 stays reserved until people have shown that they can use
+the pictures. [Our tests](docs/test-2026-12-27.md) were small, and only Claude models followed the prompt in them.
+The texts and the drawings are not in this repo, so you can't check the results yourself.
 
 **The drafts:**
 
@@ -172,7 +175,7 @@ people have shown that they can use the pictures.
 
 - Six agents had to say for 50 messages whether they would use it. They were right 291 times out of 300.
 - Nine other agents were handed the folder and used it. All nine read `PROMPT.md` before they drew. In a later test 29 of
-  30 used it. The other one was among five who were asked for a picture prompt, and wrote one of its own.
+  30 used it. The other one was among five who were asked for a picture prompt.
 - Six of the nine had to draw from a text. A separate checker would hand over five of the six pictures. In the sixth
   one arrow is missing and one points the wrong way, although its maker said that all arrows were right.
 - Two had no text to draw from. Their pictures came from what the model knows, and neither said so clearly. So 0.3.0 got
@@ -181,27 +184,38 @@ people have shown that they can use the pictures.
 
 **The stats and the picture prompt:**
 
-- The four counts in the stats fitted the SVG code of the last 33 drawings. Before that they were wrong twice.
-  But two of the 33 have arrowheads that nobody can see, because a box or a label covers them, and **the stats count
-  those too**. The prompt tells the model to count in the picture as well, and that did not prevent it.
+- The four counts in the stats fitted the SVG code of 33 drawings: the last 22 of one test, and the 11 by 0.3.0 in a
+  later one. Before that they were wrong twice. But two of the 33 have arrowheads that nobody can see, because a box
+  or a label covers them, and **the stats count those too**. The prompt tells the model to count in the picture as
+  well, and that did not prevent it.
 - One drawing had an arrowhead that pointed backwards, and its stats did not show that.
 - We put one mistake in each of 29 pictures, such as a missing arrow or a changed number. Fresh agents who had
   only the picture and the stats found 27, and called all four correct pictures correct.
 - Four agents redrew a diagram from its picture prompt alone, with every word and every arrow right. But they
   were Claude models that wrote an SVG, **not image models**.
 - **Expect mistakes from an image model.** We had four pictures of one diagram by Nano Banana Pro, and all four
-  had a mistake in meaning. Two came from a prompt made without Depict, but with the same parts as a picture
-  prompt by Depict.
+  had a mistake in meaning. Depict wrote none of the prompts. Two of the pictures came from a prompt with the same
+  parts as a picture prompt by Depict.
+
+**What the prompt leaves open.** Agents fill these in differently, so say what you want:
+
+- how to show what is unknown
+- whether an ordinary "no" is a dashed red line
+- which mark fits a step that waits for someone else
+- whether a style of your own also covers the colours of the lines and the icons
 
 **Not tested:**
 
 - A picture prompt written by Depict in an image model, Nano Banana Pro or any other.
 - Whether a person can find mistakes with the stats. Only AI readers tried.
 - Whether a person can do what a picture was made for, which is the goal.
-- Whether 0.3.0 draws better than an AI without it, or than the older text.
+- Whether 0.5.0 draws better than 0.3.0, 0.4.0 or an AI without it. We compared it with our older skill only.
+- Whether a pasted prompt gains from what is new in 0.5.0.
 - How often the skill starts by itself, and how well it does in daily use. We tried version 0.4.0
   [four times in Claude Code](docs/test-2027-01-01.md#in-claude-code), beside our older skill.
-- Any other client, models of other companies, and installing it from GitHub with an installer such as `npx skills`.
+- Any other client, and models of other companies.
+- Installing it from GitHub itself. We tried `git clone` with a copy on the same computer, and an installer such as
+  `npx skills` not at all.
 
 [The background](docs/background.md) explains the ideas, the three levels of instruction, and where it all
 comes from. It also gives the reasons for the rules in the prompt.

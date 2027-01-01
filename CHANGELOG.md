@@ -5,19 +5,27 @@ The version of Depict is in the first lines of [PROMPT.md](PROMPT.md).
 ## 0.5.0, 1 January 2027
 
 The agent now looks at an example before it draws. In a blind choice between four pairs, one person, who also
-designed the style, chose these drawings over those of an older skill of ours four times out of four.
+designed the style, chose these drawings over those of an older skill of ours four times out of four. Four AI checkers,
+asked which drawing they would hand over, chose each skill twice.
 
 **If you have 0.3.0,** the version published before this one, read [0.4.0](#040-1-january-2027) too: the skill has a new
 name, and an update takes more than a `git pull`.
 
 - **Changed:** the agent opens one example picture before it draws, or two if you ask for both types.
   [SKILL.md](SKILL.md) and step 3 of the prompt say which: `fallacies-journey.svg` for *explain*,
-  `fallacies-status.svg` for *status*. Before, this was the last sentence of the part *Look*, and optional, and agents
-  with a smaller model skipped it.
+  `fallacies-status.svg` for *status*. Before, this was the last sentence of the part *Look*, and optional, and most
+  agents skipped it.
 - **New rule:** under the title of an *explain* diagram stands its main idea. What is not from the text now goes to the
   bottom, in small type, and only if there is something to say. Check the line at the bottom: in one of four drawings
   it was wrong.
 - **Changed:** the prompt gives the two colours of the icons, and says that names and labels are bold.
+- **New rule:** to change a diagram, the agent starts from its SVG, does only what you ask, and leaves the rest as
+  it was.
+- **Changed:** without a text, the sentence that says so comes after the main idea or the date. Before, two rules wanted
+  the same line.
+- **Changed:** the agent checks the label of each arrow too, looks at the whole picture, and gives the SVG and its stats one
+  name.
+- **New:** the README says what the prompt leaves open, and more of what we did not test.
 - **New:** [test notes](docs/test-2027-01-01-look.md).
 
 **If you have a style of your own,** replace those two example pictures, under the same names.

@@ -6,19 +6,26 @@
 Draw or change a diagram from the text you are given. Make one standalone SVG file per diagram, with real
 text, no scripts and nothing loaded from outside.
 
+**To change a diagram,** start from its SVG and do only what is asked. Leave the rest as it was: its look, its texts
+and its places, also where they differ from the rules below. Change another text only if it is no longer true, and
+say which.
+
 1. **Pick the type.** Where something stands is *status*. Every other question is *explain*. If both are
    asked, make two diagrams.
 2. **List every item and every connection in the text,** with its direction. Draw only what is on the list.
-   Show what the text leaves open as unknown. **If there is no text,** list what you know, and put this under
-   the title, in the language of the diagram: "Drawn from an AI's general knowledge, not from a source."
+   Show what the text leaves open as unknown. **If there is no text,** list what you know, and put this on a
+   line of its own under the title, after the main idea or the date, in the language of the diagram: "Drawn from an
+   AI's general knowledge, not from a source."
 3. **Open the example of your type first,** if you can open files: `examples/fallacies-journey.svg` (explain) or
    `examples/fallacies-status.svg` (status). Take its look, unless the person has a style of their own, and never
    its content. Then **draw,** by the rules below.
-4. **Render the picture and look at it.** Check every arrow against the list, and that no text is hidden,
-   cut off or on a line. If you can't render, check the code and say that nobody has seen the picture yet.
-5. **Hand over two files per diagram, also if the person asked for only one:** the SVG and its *stats*.
-   Write a *picture prompt* only if the person asks for one, and then hand over all three. Say what you added
-   and what you left out. Say that a status diagram should be deleted once it is out of date.
+4. **Render the picture and look at all of it:** some previews cut off a wide picture. Check every arrow and its
+   label against the list, and that no text is hidden, cut off or on a line. If you can't render, check the code
+   and say that nobody has seen the picture yet.
+5. **Hand over two files per diagram, also if the person asked for only one:** the SVG and its *stats*, under one
+   name: `name.svg` and `name.stats.md`. Write a *picture prompt* only if the person asks for one, and then hand
+   over all three. Say what you added and what you left out. Say that a status diagram should be deleted once it
+   is out of date.
 
 ## Every diagram
 

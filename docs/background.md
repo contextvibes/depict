@@ -59,14 +59,19 @@ a draft found it. **Style** is taste, which a model can't know.
 | *Explain* covers every question that is not about status | A review found that "how do these differ?" fitted neither type | Review |
 | List first, draw only what is on the list, show unknowns | A picture hides an invented link better than a sentence does | Reasoned |
 | Without a text, say so under the title | Two of two pictures drawn without a text did not clearly say that the content came from the model | Seen |
+| To change a diagram, leave the rest as it was | The steps describe a new drawing. One agent that had to repair a picture also changed the person's text. Another gave a diagram with a look of its own four icons nobody had asked for | Seen |
+| The sentence on general knowledge comes after the main idea or the date | Two rules wanted the same line, and no order was given | Review |
 | Render and look | Wrong arrows and hidden text show only in the picture. It is no guarantee: one agent looked, and still did not see that one arrow was missing and one reversed | Reasoned |
+| Look at all of it | Two of six agents, and later three of five, first saw only a part of their picture. On a Mac, Quick Look cuts off a wide one; `sips -s format png name.svg --out name.png` shows all of it | Seen |
+| Check the label of an arrow too | One label said less than the text, and the agent did not notice | Seen once |
 | Say so if you can't render | Otherwise a checked and an unchecked picture look the same | Review |
 | Say what you added and left out | The reader can then disagree with it | Reasoned |
 | Delete an old status diagram | It still looks current when it no longer is | Reasoned |
 | The SVG and its stats, also if asked for one file | Two agents left files out, because the person had asked for one picture or one prompt | Seen |
+| One name for the SVG and its stats | Five agents named the stats in three ways | Seen |
 | A picture prompt only if asked for | It holds every text in the diagram, and whoever runs the image model gets those. In two places where we use Depict we had added this rule by hand | Reasoned |
 | A name and one line in each box, each thing once | The fuller pictures were not chosen | Seen, weakly |
-| Open one example before drawing, and which one | The example shows the look better than words do. When it was the last sentence of *Look*, and optional, none of six agents (Haiku and Sonnet) opened one. When only the prompt named the picture, two of four took another one, by its file name | [Seen](test-2027-01-01-look.md) |
+| Open one example before drawing, and which one | The example shows the look better than words do. When it was the last sentence of *Look*, and optional, six of nine agents did not open one with 0.3.0, and six of eight with 0.4.0. When only the prompt named the picture, two of four took another one, by its file name | [Seen](test-2027-01-01-look.md) |
 | The main idea under the title of an *explain* diagram | Without the rule, that line went to what was not from the text, or even said that nothing was added | [Seen](test-2027-01-01-look.md) |
 | One sentence on what is not from the text | One conclusion had no mark; notes at every box confused the judge | Seen |
 | That sentence at the bottom, in small type | Under the title it took the place of the main idea | [Seen](test-2027-01-01-look.md) |
@@ -162,7 +167,8 @@ Variety in [Diffract](https://github.com/contextvibes/diffract).
 
 ## Where the ideas come from
 
-Little here is new. What we add is the selection, and a test that decides what stays.
+Little here is new. What we add is the selection, and the aim to keep only what a test shows is needed. The table above
+says which rules have not had that test.
 
 | Idea | Source |
 |---|---|
